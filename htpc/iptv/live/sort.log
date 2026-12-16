@@ -1,346 +1,557 @@
-测速日志 2026-12-16 02:04:04
+测速日志 2026-12-16 16:54:00
 速度阈值: 50KB/s
 去重功能: 已启用
 EPG源: https://gh-proxy.com/https://raw.githubusercontent.com/adminouyang/231006/refs/heads/main/py/TV/EPG/epg.xml
-[2026-12-16 02:04:33] ✅ 测速成功: https://tmxk.pp.ua/tv.mp4
-   速度: 2323.29KB/s > 50KB/s | 数据量: 104.0KB | 总耗时: 0.96s
-[2026-12-16 02:04:33] ⚠️ 仅读取 0.2KB 数据: http://166.0.198.156:5051/post/index.m3u8?proxy=true&token=1314&pid=4gtv-4gtv003&cid=1
-[2026-12-16 02:04:33] ✅ 测速成功: http://166.0.198.156:5051/post/index.m3u8?proxy=true&token=1314&pid=4gtv-4gtv003&cid=1
-   速度: 202.15KB/s > 50KB/s | 数据量: 0.2KB | 总耗时: 0.66s
-[2026-12-16 02:04:34] ⚠️ 仅读取 0.3KB 数据: http://php.jdshipin.com/TVOD/iptv.php?id=fct2
-[2026-12-16 02:04:34] ✅ 测速成功: http://php.jdshipin.com/TVOD/iptv.php?id=fct2
-   速度: 260.74KB/s > 50KB/s | 数据量: 0.3KB | 总耗时: 0.95s
-[2026-12-16 02:04:35] ⚠️ 仅读取 0.0KB 数据: http://php.jdshipin.com:8880/PLTV/iptv.php?id=xinghe
-[2026-12-16 02:04:35] ⚠️ 速度不足: http://php.jdshipin.com:8880/PLTV/iptv.php?id=xinghe
-   速度: 12.70KB/s <= 50KB/s | 数据量: 0.0KB | 总耗时: 0.47s
-[2026-12-16 02:04:35] ⚠️ 仅读取 0.2KB 数据: http://74.91.26.218:82/live/cctv1hd.m3u8
-[2026-12-16 02:04:35] ✅ 测速成功: http://74.91.26.218:82/live/cctv1hd.m3u8
-   速度: 205.08KB/s > 50KB/s | 数据量: 0.2KB | 总耗时: 0.13s
-[2026-12-16 02:04:36] ❌ 测速失败: https://mytv.cdn.loc.cc/o12.php?id=fct
+[2026-12-16 16:54:23] ✅ 测速成功: https://tmxk.pp.ua/tv.mp4
+   速度: 238.56KB/s > 50KB/s | 数据量: 104.0KB | 总耗时: 1.46s
+[2026-12-16 16:54:26] ⚠️ 仅读取 0.2KB 数据: http://play.kankanlive.com/live/1698234869325962.m3u8
+[2026-12-16 16:54:26] ✅ 测速成功: http://play.kankanlive.com/live/1698234869325962.m3u8
+   速度: 249.02KB/s > 50KB/s | 数据量: 0.2KB | 总耗时: 2.45s
+[2026-12-16 16:54:26] ⚠️ 仅读取 0.5KB 数据: http://pull-f3.douyinliving.com/media/stream-697028530790728530.m3u8?auth_key=1797583119-0-0-1e0450b5f8cfd226fb87b0725bbbb435&arch_hrchy=s2&s_anchor=1&major_anchor_level=vip&t_id=037-20261211170839DADDDBEB308DA05140B8-9ALZxT
+[2026-12-16 16:54:26] ✅ 测速成功: http://pull-f3.douyinliving.com/media/stream-697028530790728530.m3u8?auth_key=1797583119-0-0-1e0450b5f8cfd226fb87b0725bbbb435&arch_hrchy=s2&s_anchor=1&major_anchor_level=vip&t_id=037-20261211170839DADDDBEB308DA05140B8-9ALZxT
+   速度: 481.45KB/s > 50KB/s | 数据量: 0.5KB | 总耗时: 0.76s
+[2026-12-16 16:54:28] ⚠️ 仅读取 0.5KB 数据: http://pull-hls-f1.douyinliving.com/media/stream-408757312587301714/playlist.m3u8?keeptime=00093a80&wsSecret=938c65df604fbf3e2122d55d6ca133ae&wsTime=6b1bbddb&arch_hrchy=s2&s_anchor=1&major_anchor_level=vip&t_id=037-202612111709476F049238D80744115411-FNOu7I
+[2026-12-16 16:54:28] ✅ 测速成功: http://pull-hls-f1.douyinliving.com/media/stream-408757312587301714/playlist.m3u8?keeptime=00093a80&wsSecret=938c65df604fbf3e2122d55d6ca133ae&wsTime=6b1bbddb&arch_hrchy=s2&s_anchor=1&major_anchor_level=vip&t_id=037-202612111709476F049238D80744115411-FNOu7I
+   速度: 499.02KB/s > 50KB/s | 数据量: 0.5KB | 总耗时: 1.65s
+[2026-12-16 16:54:29] ⚠️ 仅读取 0.2KB 数据: http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
+[2026-12-16 16:54:29] ✅ 测速成功: http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
+   速度: 225.59KB/s > 50KB/s | 数据量: 0.2KB | 总耗时: 1.08s
+[2026-12-16 16:54:30] ⚠️ 仅读取 0.2KB 数据: http://182.150.112.112:2025/hls/57/index.m3u8
+[2026-12-16 16:54:30] ✅ 测速成功: http://182.150.112.112:2025/hls/57/index.m3u8
+   速度: 233.40KB/s > 50KB/s | 数据量: 0.2KB | 总耗时: 0.49s
+[2026-12-16 16:54:33] ⚠️ 仅读取 0.1KB 数据: https://hlsbkmgsplive.miguvideo.com/wd-hunanhd-2500/01.m3u8?&HlsSubType=&encrypt=
+[2026-12-16 16:54:33] ✅ 测速成功: https://hlsbkmgsplive.miguvideo.com/wd-hunanhd-2500/01.m3u8?&HlsSubType=&encrypt=
+   速度: 142.58KB/s > 50KB/s | 数据量: 0.1KB | 总耗时: 3.50s
+[2026-12-16 16:54:34] ⚠️ 仅读取 0.3KB 数据: http://ali-xwl.cztv.com/live/channel011080Plxw.m3u8
+[2026-12-16 16:54:34] ✅ 测速成功: http://ali-xwl.cztv.com/live/channel011080Plxw.m3u8
+   速度: 345.70KB/s > 50KB/s | 数据量: 0.3KB | 总耗时: 1.36s
+[2026-12-16 16:54:35] ⚠️ 仅读取 0.4KB 数据: http://by4.nty.tv189.cn/live/tm-xpdfws-4000k.m3u8
+[2026-12-16 16:54:35] ✅ 测速成功: http://by4.nty.tv189.cn/live/tm-xpdfws-4000k.m3u8
+   速度: 443.36KB/s > 50KB/s | 数据量: 0.4KB | 总耗时: 0.70s
+[2026-12-16 16:54:36] ⚠️ 仅读取 0.2KB 数据: http://114.242.62.109:888/hls/31/index.m3u8
+[2026-12-16 16:54:36] ✅ 测速成功: http://114.242.62.109:888/hls/31/index.m3u8
+   速度: 246.09KB/s > 50KB/s | 数据量: 0.2KB | 总耗时: 0.45s
+[2026-12-16 16:54:36] ⚠️ 仅读取 2.7KB 数据: http://183.234.143.5:85/tsfile/live/1007_1.m3u8?key=txiptv&playlive=0&authid=0
+[2026-12-16 16:54:36] ✅ 测速成功: http://183.234.143.5:85/tsfile/live/1007_1.m3u8?key=txiptv&playlive=0&authid=0
+   速度: 1720.87KB/s > 50KB/s | 数据量: 2.7KB | 总耗时: 0.49s
+[2026-12-16 16:54:37] ⚠️ 仅读取 0.4KB 数据: http://120.238.85.131:9901/tsfile/live/1018_1.m3u8?key=txiptv&playlive=0&authid=0
+[2026-12-16 16:54:37] ✅ 测速成功: http://120.238.85.131:9901/tsfile/live/1018_1.m3u8?key=txiptv&playlive=0&authid=0
+   速度: 433.59KB/s > 50KB/s | 数据量: 0.4KB | 总耗时: 1.12s
+[2026-12-16 16:54:38] ⚠️ 仅读取 0.1KB 数据: https://liveplay-srs.voc.com.cn/hls/tv/203_10cdf5.m3u8
+[2026-12-16 16:54:38] ✅ 测速成功: https://liveplay-srs.voc.com.cn/hls/tv/203_10cdf5.m3u8
+   速度: 142.58KB/s > 50KB/s | 数据量: 0.1KB | 总耗时: 1.27s
+[2026-12-16 16:54:47] ⚠️ 仅读取 0.3KB 数据: http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8
+[2026-12-16 16:54:47] ✅ 测速成功: http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8
+   速度: 289.06KB/s > 50KB/s | 数据量: 0.3KB | 总耗时: 8.42s
+[2026-12-16 16:54:48] ⚠️ 仅读取 1.1KB 数据: http://hzcm-live.media.hugd.com/3f5fa7d64c7c46a38c6bd8ad35e836cc/65128273761b4731ae53729ea6dcf932.m3u8?auth_key=2277598215-9d21c15111244bea8d298c361d31a72e-0-d031198f58d44b0e91ba2e3f3b188865
+[2026-12-16 16:54:48] ✅ 测速成功: http://hzcm-live.media.hugd.com/3f5fa7d64c7c46a38c6bd8ad35e836cc/65128273761b4731ae53729ea6dcf932.m3u8?auth_key=2277598215-9d21c15111244bea8d298c361d31a72e-0-d031198f58d44b0e91ba2e3f3b188865
+   速度: 1118.16KB/s > 50KB/s | 数据量: 1.1KB | 总耗时: 1.17s
+[2026-12-16 16:54:52] ❌ 测速失败: http://live.shaoxing.com.cn/video/s10001-sxtv1/index.m3u8
+   错误: HTTPConnectionPool(host='live.shaoxing.com.cn', port=80): Max retries exceeded with url: /video/s10001-sxtv1/index.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='live.shaoxing.com.cn', port=80) at 0x77e7651908d0>, 'Connection to live.shaoxing.com.cn timed out. (connect timeout=3.05)')) | 域名: live.shaoxing.com.cn:80
+[2026-12-16 16:54:53] ⚠️ 仅读取 0.6KB 数据: http://nklive.nbs.cn/hls/d511bc9d-a694-4453-b3a2-4fc842cc97a1/index.m3u8
+[2026-12-16 16:54:53] ✅ 测速成功: http://nklive.nbs.cn/hls/d511bc9d-a694-4453-b3a2-4fc842cc97a1/index.m3u8
+   速度: 575.20KB/s > 50KB/s | 数据量: 0.6KB | 总耗时: 1.06s
+[2026-12-16 16:54:53] ⚠️ 仅读取 0.4KB 数据: http://stream3.huaihai.tv/xz2t/sd/live.m3u8
+[2026-12-16 16:54:53] ✅ 测速成功: http://stream3.huaihai.tv/xz2t/sd/live.m3u8
+   速度: 384.77KB/s > 50KB/s | 数据量: 0.4KB | 总耗时: 0.80s
+[2026-12-16 16:54:54] ⚠️ 仅读取 0.4KB 数据: http://zjtv-wshls.homecdn.com/live/2aa50.m3u8
+[2026-12-16 16:54:54] ✅ 测速成功: http://zjtv-wshls.homecdn.com/live/2aa50.m3u8
+   速度: 432.62KB/s > 50KB/s | 数据量: 0.4KB | 总耗时: 0.97s
+[2026-12-16 16:54:56] ⚠️ 仅读取 0.4KB 数据: http://m.m3u8.wifiwx.com/live/wifiwx-494.m3u8
+[2026-12-16 16:54:56] ✅ 测速成功: http://m.m3u8.wifiwx.com/live/wifiwx-494.m3u8
+   速度: 430.66KB/s > 50KB/s | 数据量: 0.4KB | 总耗时: 1.19s
+[2026-12-16 16:54:58] ⚠️ 仅读取 7.6KB 数据: http://stream.thmz.com/wxtv1/sd/live.m3u8
+[2026-12-16 16:54:58] ✅ 测速成功: http://stream.thmz.com/wxtv1/sd/live.m3u8
+   速度: 7555.66KB/s > 50KB/s | 数据量: 7.6KB | 总耗时: 2.00s
+[2026-12-16 16:54:59] ⚠️ 仅读取 0.1KB 数据: http://jrlive.jrntv.com/live/jrxwzh/playlist.m3u8
+[2026-12-16 16:54:59] ⚠️ 速度不足: http://jrlive.jrntv.com/live/jrxwzh/playlist.m3u8
+   速度: 2.04KB/s <= 50KB/s | 数据量: 0.1KB | 总耗时: 1.53s
+[2026-12-16 16:55:01] ⚠️ 仅读取 0.3KB 数据: http://live.wjyanghu.com/live/CH2.m3u8
+[2026-12-16 16:55:01] ✅ 测速成功: http://live.wjyanghu.com/live/CH2.m3u8
+   速度: 266.60KB/s > 50KB/s | 数据量: 0.3KB | 总耗时: 1.85s
+[2026-12-16 16:55:02] ⚠️ 仅读取 0.3KB 数据: http://livebjsy.chinamcache.com/live/zb01.m3u8
+[2026-12-16 16:55:02] ✅ 测速成功: http://livebjsy.chinamcache.com/live/zb01.m3u8
+   速度: 297.85KB/s > 50KB/s | 数据量: 0.3KB | 总耗时: 0.99s
+[2026-12-16 16:55:03] ⚠️ 仅读取 0.2KB 数据: https://livebjsy.chinamcache.com/live/zb02.flv
+[2026-12-16 16:55:03] ✅ 测速成功: https://livebjsy.chinamcache.com/live/zb02.flv
+   速度: 248.05KB/s > 50KB/s | 数据量: 0.2KB | 总耗时: 0.85s
+[2026-12-16 16:55:06] ❌ 测速失败: https://rmplive.hljtv.com/live/haerbin.m3u8
+   错误: HTTPSConnectionPool(host='rmplive.hljtv.com', port=443): Max retries exceeded with url: /live/haerbin.m3u8 (Caused by ConnectTimeoutError(<HTTPSConnection(host='rmplive.hljtv.com', port=443) at 0x77e7651c2310>, 'Connection to rmplive.hljtv.com timed out. (connect timeout=3.05)')) | 域名: rmplive.hljtv.com:443
+[2026-12-16 16:55:07] ⚠️ 仅读取 0.4KB 数据: https://stream.hrbtv.net/xwzh/sd/live.m3u8
+[2026-12-16 16:55:07] ✅ 测速成功: https://stream.hrbtv.net/xwzh/sd/live.m3u8
+   速度: 355.47KB/s > 50KB/s | 数据量: 0.4KB | 总耗时: 1.21s
+[2026-12-16 16:55:08] ⚠️ 仅读取 0.4KB 数据: http://stream.hrbtv.net/xwzh/sd/live.m3u8
+[2026-12-16 16:55:08] ✅ 测速成功: http://stream.hrbtv.net/xwzh/sd/live.m3u8
+   速度: 355.47KB/s > 50KB/s | 数据量: 0.4KB | 总耗时: 0.57s
+[2026-12-16 16:55:11] ❌ 测速失败: https://masterpull.hljtv.com/live/vQtnS3vX.m3u8
+   错误: HTTPSConnectionPool(host='masterpull.hljtv.com', port=443): Max retries exceeded with url: /live/vQtnS3vX.m3u8 (Caused by ConnectTimeoutError(<HTTPSConnection(host='masterpull.hljtv.com', port=443) at 0x77e765190d90>, 'Connection to masterpull.hljtv.com timed out. (connect timeout=3.05)')) | 域名: masterpull.hljtv.com:443
+[2026-12-16 16:55:12] ⚠️ 仅读取 0.5KB 数据: http://ms3.yichuntv.com/live/e5d7b4b95cf849d79fa3964431dca1f3?fmt=h264_800k_flv
+[2026-12-16 16:55:12] ✅ 测速成功: http://ms3.yichuntv.com/live/e5d7b4b95cf849d79fa3964431dca1f3?fmt=h264_800k_flv
+   速度: 492.19KB/s > 50KB/s | 数据量: 0.5KB | 总耗时: 0.97s
+[2026-12-16 16:55:16] ⚠️ 仅读取 0.5KB 数据: http://live.qthnews.org.cn:1935/live/live1/800k/tzwj_video.m3u8
+[2026-12-16 16:55:16] ⚠️ 速度不足: http://live.qthnews.org.cn:1935/live/live1/800k/tzwj_video.m3u8
+   速度: 1.97KB/s <= 50KB/s | 数据量: 0.5KB | 总耗时: 3.60s
+[2026-12-16 16:55:18] ⚠️ 仅读取 0.0KB 数据: https://liveplaysr.dbw.cn/lsdream/amzPoBP/1000/live.m3u8
+[2026-12-16 16:55:18] ⚠️ 速度不足: https://liveplaysr.dbw.cn/lsdream/amzPoBP/1000/live.m3u8
+   速度: 7.81KB/s <= 50KB/s | 数据量: 0.0KB | 总耗时: 1.97s
+[2026-12-16 16:55:18] ⚠️ 仅读取 0.0KB 数据: http://play-a2.quklive.com/live/1744277411242065.m3u8
+[2026-12-16 16:55:18] ⚠️ 速度不足: http://play-a2.quklive.com/live/1744277411242065.m3u8
+   速度: 16.60KB/s <= 50KB/s | 数据量: 0.0KB | 总耗时: 0.79s
+[2026-12-16 16:55:19] ⚠️ 仅读取 0.0KB 数据: https://play-a2.quklive.com/live/1754033359790055.m3u8
+[2026-12-16 16:55:19] ⚠️ 速度不足: https://play-a2.quklive.com/live/1754033359790055.m3u8
+   速度: 16.60KB/s <= 50KB/s | 数据量: 0.0KB | 总耗时: 0.71s
+[2026-12-16 16:55:23] ❌ 测速失败: http://gxlive.snrtv.com/nlws-SD.m3u8
+   错误: HTTPConnectionPool(host='gxlive.snrtv.com', port=80): Max retries exceeded with url: /nlws-SD.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='gxlive.snrtv.com', port=80) at 0x77e76518f090>, 'Connection to gxlive.snrtv.com timed out. (connect timeout=3.05)')) | 域名: gxlive.snrtv.com:80
+[2026-12-16 16:55:24] ⚠️ 仅读取 0.0KB 数据: https://xatv-yt.xiancity.cn/live/1/index.m3u8
+[2026-12-16 16:55:24] ⚠️ 速度不足: https://xatv-yt.xiancity.cn/live/1/index.m3u8
+   速度: 0.00KB/s <= 50KB/s | 数据量: 0.0KB | 总耗时: 0.98s
+[2026-12-16 16:55:26] ⚠️ 仅读取 0.2KB 数据: https://hplayer1.juyun.tv/camera/140908134.m3u8
+[2026-12-16 16:55:26] ✅ 测速成功: https://hplayer1.juyun.tv/camera/140908134.m3u8
+   速度: 240.23KB/s > 50KB/s | 数据量: 0.2KB | 总耗时: 1.74s
+[2026-12-16 16:55:30] ⚠️ 仅读取 0.2KB 数据: http://hls.nntv.cn/nnlive/NNTV_NEWS_A.m3u8
+[2026-12-16 16:55:30] ✅ 测速成功: http://hls.nntv.cn/nnlive/NNTV_NEWS_A.m3u8
+   速度: 235.35KB/s > 50KB/s | 数据量: 0.2KB | 总耗时: 4.45s
+[2026-12-16 16:55:33] ❌ 测速失败: http://live.gxrb.com.cn/gx/binyang/index.m3u8
+   错误: HTTPConnectionPool(host='live.gxrb.com.cn', port=80): Max retries exceeded with url: /gx/binyang/index.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='live.gxrb.com.cn', port=80) at 0x77e7651837d0>, 'Connection to live.gxrb.com.cn timed out. (connect timeout=3.05)')) | 域名: live.gxrb.com.cn:80
+[2026-12-16 16:55:37] ❌ 测速失败: http://live.cms.anhuinews.com/video/s10003-lbtv/index.m3u8
+   错误: HTTPConnectionPool(host='live.cms.anhuinews.com', port=80): Max retries exceeded with url: /video/s10003-lbtv/index.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='live.cms.anhuinews.com', port=80) at 0x77e763f22390>, 'Connection to live.cms.anhuinews.com timed out. (connect timeout=3.05)')) | 域名: live.cms.anhuinews.com:80
+[2026-12-16 16:55:38] ⚠️ 仅读取 7.2KB 数据: https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/906341e6f19b4c4bacdc89941eb85d12/index.m3u8
+[2026-12-16 16:55:38] ✅ 测速成功: https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/906341e6f19b4c4bacdc89941eb85d12/index.m3u8
+   速度: 7179.69KB/s > 50KB/s | 数据量: 7.2KB | 总耗时: 1.84s
+[2026-12-16 16:55:39] ⚠️ 仅读取 0.1KB 数据: http://stream2.jlntv.cn/baishan1/playlist.m3u8
+[2026-12-16 16:55:39] ✅ 测速成功: http://stream2.jlntv.cn/baishan1/playlist.m3u8
+   速度: 90.82KB/s > 50KB/s | 数据量: 0.1KB | 总耗时: 0.99s
+[2026-12-16 16:55:41] ⚠️ 仅读取 0.3KB 数据: http://tvfile.mcrm.org.cn/nmip-media/channellive/channel103064/playlist.m3u8
+[2026-12-16 16:55:41] ✅ 测速成功: http://tvfile.mcrm.org.cn/nmip-media/channellive/channel103064/playlist.m3u8
+   速度: 259.77KB/s > 50KB/s | 数据量: 0.3KB | 总耗时: 1.45s
+[2026-12-16 16:55:42] ⚠️ 仅读取 0.3KB 数据: http://file.i0834.cn/nmpi-media/channellive/channel115044/playlist.m3u8
+[2026-12-16 16:55:42] ✅ 测速成功: http://file.i0834.cn/nmpi-media/channellive/channel115044/playlist.m3u8
+   速度: 266.60KB/s > 50KB/s | 数据量: 0.3KB | 总耗时: 1.05s
+[2026-12-16 16:55:42] ⚠️ 仅读取 0.3KB 数据: http://175.155.106.72:89/live1/live1.m3u8
+[2026-12-16 16:55:42] ✅ 测速成功: http://175.155.106.72:89/live1/live1.m3u8
+   速度: 260.74KB/s > 50KB/s | 数据量: 0.3KB | 总耗时: 0.49s
+[2026-12-16 16:55:44] ⚠️ 仅读取 0.2KB 数据: http://live1.gatv.com.cn:85/live/XWZH.m3u8
+[2026-12-16 16:55:44] ⚠️ 速度不足: http://live1.gatv.com.cn:85/live/XWZH.m3u8
+   速度: 0.97KB/s <= 50KB/s | 数据量: 0.2KB | 总耗时: 1.17s
+[2026-12-16 16:55:47] ❌ 测速失败: http://m3u8.channel.luzhoubs.com/nmip-media/channellive/channel106011/playlist.m3u8
+   错误: HTTPConnectionPool(host='m3u8.channel.luzhoubs.com', port=80): Max retries exceeded with url: /nmip-media/channellive/channel106011/playlist.m3u8 (Caused by NewConnectionError("HTTPConnection(host='m3u8.channel.luzhoubs.com', port=80): Failed to establish a new connection: [Errno 101] Network is unreachable")) | 域名: m3u8.channel.luzhoubs.com:80
+[2026-12-16 16:55:48] ⚠️ 仅读取 0.2KB 数据: http://live2.gatv.com.cn:86/live/WS.m3u8
+[2026-12-16 16:55:48] ⚠️ 速度不足: http://live2.gatv.com.cn:86/live/WS.m3u8
+   速度: 0.93KB/s <= 50KB/s | 数据量: 0.2KB | 总耗时: 0.96s
+[2026-12-16 16:55:52] ❌ 测速失败: http://channel.wcrmt.cn/nmip-media/channellive/channel105268/playlist.m3u8
+   错误: HTTPConnectionPool(host='channel.wcrmt.cn', port=80): Max retries exceeded with url: /nmip-media/channellive/channel105268/playlist.m3u8 (Caused by NewConnectionError("HTTPConnection(host='channel.wcrmt.cn', port=80): Failed to establish a new connection: [Errno 101] Network is unreachable")) | 域名: channel.wcrmt.cn:80
+[2026-12-16 16:55:55] ⚠️ 仅读取 0.3KB 数据: https://livepull.dachuan.org.cn/live/fmzb1653876985419.m3u8
+[2026-12-16 16:55:55] ✅ 测速成功: https://livepull.dachuan.org.cn/live/fmzb1653876985419.m3u8
+   速度: 251.95KB/s > 50KB/s | 数据量: 0.3KB | 总耗时: 3.18s
+[2026-12-16 16:55:59] ❌ 测速失败: http://m3u8.channel.wsrtv.com.cn/cms/videos/nmip-media/channellive/channel7/playlist.m3u8
+   错误: HTTPConnectionPool(host='m3u8.channel.wsrtv.com.cn', port=80): Max retries exceeded with url: /cms/videos/nmip-media/channellive/channel7/playlist.m3u8 (Caused by NewConnectionError("HTTPConnection(host='m3u8.channel.wsrtv.com.cn', port=80): Failed to establish a new connection: [Errno 101] Network is unreachable")) | 域名: m3u8.channel.wsrtv.com.cn:80
+[2026-12-16 16:56:01] ⚠️ 仅读取 0.1KB 数据: http://jwcdnqx.hebyun.com.cn/live/jybd/1500k/tzwj_video.m3u8
+[2026-12-16 16:56:01] ✅ 测速成功: http://jwcdnqx.hebyun.com.cn/live/jybd/1500k/tzwj_video.m3u8
+   速度: 149.41KB/s > 50KB/s | 数据量: 0.1KB | 总耗时: 1.57s
+[2026-12-16 16:56:01] ❌ 测速失败: http://live.bdgdw.com/channel1/sd/live.m3u8
+   错误: HTTPConnectionPool(host='live.bdgdw.com', port=80): Max retries exceeded with url: /channel1/sd/live.m3u8 (Caused by NameResolutionError("HTTPConnection(host='live.bdgdw.com', port=80): Failed to resolve 'live.bdgdw.com' ([Errno -5] No address associated with hostname)")) | 域名: live.bdgdw.com:80
+[2026-12-16 16:56:02] ⚠️ 仅读取 0.5KB 数据: https://jwcdnqx.hebyun.com.cn/live/hdxwzh/1500k/tzwj_video.m3u8
+[2026-12-16 16:56:02] ✅ 测速成功: https://jwcdnqx.hebyun.com.cn/live/hdxwzh/1500k/tzwj_video.m3u8
+   速度: 513.67KB/s > 50KB/s | 数据量: 0.5KB | 总耗时: 0.84s
+[2026-12-16 16:56:06] ❌ 测速失败: http://hls.hsrtv.cn/live/hshstv1.m3u8
+   错误: HTTPConnectionPool(host='hls.hsrtv.cn', port=80): Max retries exceeded with url: /live/hshstv1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='hls.hsrtv.cn', port=80) at 0x77e7651814d0>, 'Connection to hls.hsrtv.cn timed out. (connect timeout=3.05)')) | 域名: hls.hsrtv.cn:80
+[2026-12-16 16:56:07] ⚠️ 仅读取 0.5KB 数据: http://jwplay.hebyun.com.cn/live/xtsrmtzs/1500k/tzwj_video.m3u8
+[2026-12-16 16:56:07] ✅ 测速成功: http://jwplay.hebyun.com.cn/live/xtsrmtzs/1500k/tzwj_video.m3u8
+   速度: 519.53KB/s > 50KB/s | 数据量: 0.5KB | 总耗时: 1.22s
+[2026-12-16 16:56:08] ⚠️ 仅读取 0.5KB 数据: https://jwplay.hebyun.com.cn/live/xtsrmtzs/1500k/tzwj_video.m3u8
+[2026-12-16 16:56:08] ✅ 测速成功: https://jwplay.hebyun.com.cn/live/xtsrmtzs/1500k/tzwj_video.m3u8
+   速度: 519.53KB/s > 50KB/s | 数据量: 0.5KB | 总耗时: 0.81s
+[2026-12-16 16:56:10] ⚠️ 仅读取 0.5KB 数据: http://live.zohi.tv/video/s10001-fztv-3/index.m3u8
+[2026-12-16 16:56:10] ✅ 测速成功: http://live.zohi.tv/video/s10001-fztv-3/index.m3u8
+   速度: 499.02KB/s > 50KB/s | 数据量: 0.5KB | 总耗时: 1.31s
+[2026-12-16 16:56:10] ⚠️ 仅读取 0.3KB 数据: http://183.250.71.80:8090/hls/0/index.m3u8
+[2026-12-16 16:56:10] ✅ 测速成功: http://183.250.71.80:8090/hls/0/index.m3u8
+   速度: 262.70KB/s > 50KB/s | 数据量: 0.3KB | 总耗时: 0.46s
+[2026-12-16 16:56:11] ⚠️ 仅读取 0.2KB 数据: http://live.zzyxxw.com:85/live/xwzh.m3u8
+[2026-12-16 16:56:11] ⚠️ 速度不足: http://live.zzyxxw.com:85/live/xwzh.m3u8
+   速度: 1.01KB/s <= 50KB/s | 数据量: 0.2KB | 总耗时: 0.93s
+[2026-12-16 16:56:13] ⚠️ 仅读取 0.3KB 数据: https://livezzutv.chinamcache.com/live/zb02.m3u8
+[2026-12-16 16:56:13] ✅ 测速成功: https://livezzutv.chinamcache.com/live/zb02.m3u8
+   速度: 284.18KB/s > 50KB/s | 数据量: 0.3KB | 总耗时: 1.89s
+[2026-12-16 16:56:13] ⚠️ 仅读取 2.0KB 数据: http://tvpull.dxhmt.cn:9081/tv/19001-1.m3u8
+[2026-12-16 16:56:13] ✅ 测速成功: http://tvpull.dxhmt.cn:9081/tv/19001-1.m3u8
+   速度: 1961.91KB/s > 50KB/s | 数据量: 2.0KB | 总耗时: 0.38s
+[2026-12-16 16:56:14] ⚠️ 仅读取 2.0KB 数据: http://zhpull.dxhmt.cn/anyang/7e3b40563af54e2f9f48e2c67c5d9fab/playlist.m3u8
+[2026-12-16 16:56:14] ✅ 测速成功: http://zhpull.dxhmt.cn/anyang/7e3b40563af54e2f9f48e2c67c5d9fab/playlist.m3u8
+   速度: 2027.34KB/s > 50KB/s | 数据量: 2.0KB | 总耗时: 0.80s
+[2026-12-16 16:56:14] ⚠️ 仅读取 1.4KB 数据: http://222.136.190.68:8081/live/6520562530090312540.m3u8
+[2026-12-16 16:56:14] ✅ 测速成功: http://222.136.190.68:8081/live/6520562530090312540.m3u8
+   速度: 1394.53KB/s > 50KB/s | 数据量: 1.4KB | 总耗时: 0.45s
+[2026-12-16 16:56:15] ❌ 测速失败: http://push.xytv.cn/live/871627674812443875/index.m3u8
+   错误: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) | 域名: push.xytv.cn:80
+[2026-12-16 16:56:16] ⚠️ 仅读取 0.2KB 数据: http://pili-live-hls.hebitv.com/hebi/hbtv.m3u8
+[2026-12-16 16:56:16] ✅ 测速成功: http://pili-live-hls.hebitv.com/hebi/hbtv.m3u8
+   速度: 233.40KB/s > 50KB/s | 数据量: 0.2KB | 总耗时: 0.87s
+[2026-12-16 16:56:19] ⚠️ 仅读取 0.4KB 数据: http://stream.jmtv.com.cn/xwzh/sd/live.m3u8
+[2026-12-16 16:56:19] ✅ 测速成功: http://stream.jmtv.com.cn/xwzh/sd/live.m3u8
+   速度: 356.45KB/s > 50KB/s | 数据量: 0.4KB | 总耗时: 2.40s
+[2026-12-16 16:56:19] ⚠️ 仅读取 0.3KB 数据: http://59.175.226.142:280/gb28181/xwzh.m3u8
+[2026-12-16 16:56:19] ⚠️ 速度不足: http://59.175.226.142:280/gb28181/xwzh.m3u8
+   速度: 1.05KB/s <= 50KB/s | 数据量: 0.3KB | 总耗时: 0.74s
+[2026-12-16 16:56:21] ⚠️ 仅读取 0.4KB 数据: https://liveplay.ycrmt.cn/sxgd/zhpd.m3u8
+[2026-12-16 16:56:21] ✅ 测速成功: https://liveplay.ycrmt.cn/sxgd/zhpd.m3u8
+   速度: 398.44KB/s > 50KB/s | 数据量: 0.4KB | 总耗时: 1.36s
+[2026-12-16 16:56:27] ❌ 测速失败: http://live.yantaitv.cn/live/212803c257394d429606a0815d20e3ce/710c510f5a5441cb8fc062e2dd3e1a76.m3u8
+   错误: HTTPConnectionPool(host='live.yantaitv.cn', port=80): Read timed out. (read timeout=5) | 域名: live.yantaitv.cn:80
+[2026-12-16 16:56:28] ⚠️ 仅读取 0.3KB 数据: http://liveout.btzx.com.cn/62ds9e/d9vi5g.m3u8
+[2026-12-16 16:56:28] ✅ 测速成功: http://liveout.btzx.com.cn/62ds9e/d9vi5g.m3u8
+   速度: 266.60KB/s > 50KB/s | 数据量: 0.3KB | 总耗时: 1.51s
+[2026-12-16 16:56:30] ⚠️ 仅读取 0.4KB 数据: http://live.jinnews.com.cn/xwzh/sd/live.m3u8
+[2026-12-16 16:56:30] ✅ 测速成功: http://live.jinnews.com.cn/xwzh/sd/live.m3u8
+   速度: 355.47KB/s > 50KB/s | 数据量: 0.4KB | 总耗时: 1.21s
+[2026-12-16 16:56:30] ⚠️ 仅读取 0.0KB 数据: http://live.0359tv.com/lsdream/ss4Lj11/1000/live.m3u8
+[2026-12-16 16:56:30] ⚠️ 速度不足: http://live.0359tv.com/lsdream/ss4Lj11/1000/live.m3u8
+   速度: 7.81KB/s <= 50KB/s | 数据量: 0.0KB | 总耗时: 0.76s
+[2026-12-16 16:56:56] ❌ 测速失败: https://f3jok3az.live.sxmty.com/live/hls/ebaa2bf2e7f94dc79d4e642ac76d2415/0d97361a940348729fbd0ee3f4eb9e47.m3u8
+   错误: HTTPSConnectionPool(host='f3jok3az.live.sxmty.com', port=443): Max retries exceeded with url: /live/hls/ebaa2bf2e7f94dc79d4e642ac76d2415/0d97361a940348729fbd0ee3f4eb9e47.m3u8 (Caused by ConnectTimeoutError(<HTTPSConnection(host='f3jok3az.live.sxmty.com', port=443) at 0x77e7651c1cd0>, 'Connection to f3jok3az.live.sxmty.com timed out. (connect timeout=3.05)')) | 域名: f3jok3az.live.sxmty.com:443
+[2026-12-16 16:56:56] ⚠️ 仅读取 0.2KB 数据: http://pili-live-hls.189.i2863.com/i2863-189/live_189_170656.m3u8
+[2026-12-16 16:56:56] ✅ 测速成功: http://pili-live-hls.189.i2863.com/i2863-189/live_189_170656.m3u8
+   速度: 245.12KB/s > 50KB/s | 数据量: 0.2KB | 总耗时: 0.37s
+[2026-12-16 16:56:57] ⚠️ 仅读取 0.2KB 数据: http://60.222.246.220:19433/hls1.m3u8
+[2026-12-16 16:56:57] ⚠️ 速度不足: http://60.222.246.220:19433/hls1.m3u8
+   速度: 0.79KB/s <= 50KB/s | 数据量: 0.2KB | 总耗时: 0.74s
+[2026-12-16 16:56:59] ⚠️ 仅读取 0.2KB 数据: https://play.kankanlive.com/live/1658978094528926.m3u8
+[2026-12-16 16:56:59] ✅ 测速成功: https://play.kankanlive.com/live/1658978094528926.m3u8
+   速度: 250.00KB/s > 50KB/s | 数据量: 0.2KB | 总耗时: 2.07s
+[2026-12-16 16:57:00] ⚠️ 仅读取 0.2KB 数据: http://124.152.34.102:8030/wCMq71/wCMq71_0.m3u8
+[2026-12-16 16:57:00] ⚠️ 速度不足: http://124.152.34.102:8030/wCMq71/wCMq71_0.m3u8
+   速度: 0.78KB/s <= 50KB/s | 数据量: 0.2KB | 总耗时: 0.71s
+[2026-12-16 16:57:01] ⚠️ 仅读取 0.5KB 数据: http://pull-hls-f11.douyincdn.com/media/stream-120582480369812140.m3u8?expire=1797583181&sign=21e31e7bff36f1183d49ed0048b6643d&exp_hrchy=w1&arch_hrchy=w1&major_anchor_level=common&t_id=037-2026121116394167776AAB5AEE3B592621-U1AuOM
+[2026-12-16 16:57:01] ✅ 测速成功: http://pull-hls-f11.douyincdn.com/media/stream-120582480369812140.m3u8?expire=1797583181&sign=21e31e7bff36f1183d49ed0048b6643d&exp_hrchy=w1&arch_hrchy=w1&major_anchor_level=common&t_id=037-2026121116394167776AAB5AEE3B592621-U1AuOM
+   速度: 467.77KB/s > 50KB/s | 数据量: 0.5KB | 总耗时: 1.35s
+[2026-12-16 16:57:04] ⚠️ 仅读取 0.4KB 数据: https://live.vtibet.cn/live/ZYWS20261016.stream.m3u8
+[2026-12-16 16:57:04] ✅ 测速成功: https://live.vtibet.cn/live/ZYWS20261016.stream.m3u8
+   速度: 418.95KB/s > 50KB/s | 数据量: 0.4KB | 总耗时: 2.56s
+[2026-12-16 16:57:04] ⚠️ 仅读取 0.2KB 数据: http://166.0.198.156:5051/post/index.m3u8?proxy=true&token=1314&pid=4gtv-4gtv003&cid=1
+[2026-12-16 16:57:04] ✅ 测速成功: http://166.0.198.156:5051/post/index.m3u8?proxy=true&token=1314&pid=4gtv-4gtv003&cid=1
+   速度: 202.15KB/s > 50KB/s | 数据量: 0.2KB | 总耗时: 0.61s
+[2026-12-16 16:57:07] ⚠️ 仅读取 0.3KB 数据: http://php.jdshipin.com/TVOD/iptv.php?id=fct2
+[2026-12-16 16:57:07] ✅ 测速成功: http://php.jdshipin.com/TVOD/iptv.php?id=fct2
+   速度: 260.74KB/s > 50KB/s | 数据量: 0.3KB | 总耗时: 2.87s
+[2026-12-16 16:57:07] ⚠️ 仅读取 0.0KB 数据: http://php.jdshipin.com:8880/PLTV/iptv.php?id=xinghe
+[2026-12-16 16:57:07] ⚠️ 速度不足: http://php.jdshipin.com:8880/PLTV/iptv.php?id=xinghe
+   速度: 12.70KB/s <= 50KB/s | 数据量: 0.0KB | 总耗时: 0.44s
+[2026-12-16 16:57:08] ⚠️ 仅读取 0.2KB 数据: http://74.91.26.218:82/live/cctv1hd.m3u8
+[2026-12-16 16:57:08] ✅ 测速成功: http://74.91.26.218:82/live/cctv1hd.m3u8
+   速度: 205.08KB/s > 50KB/s | 数据量: 0.2KB | 总耗时: 0.07s
+[2026-12-16 16:57:08] ❌ 测速失败: https://mytv.cdn.loc.cc/o12.php?id=fct
    错误: HTTPSConnectionPool(host='mytv.cdn.loc.cc', port=443): Max retries exceeded with url: /o12.php?id=fct (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1018)'))) | 域名: mytv.cdn.loc.cc:443
-[2026-12-16 02:04:36] ⚠️ 仅读取 0.3KB 数据: http://ottproxy2.ist.ooo/livehls/MOB-U1-NO/01.m3u8
-[2026-12-16 02:04:36] ✅ 测速成功: http://ottproxy2.ist.ooo/livehls/MOB-U1-NO/01.m3u8
-   速度: 328.12KB/s > 50KB/s | 数据量: 0.3KB | 总耗时: 0.64s
-[2026-12-16 02:04:38] ⚠️ 仅读取 0.3KB 数据: http://utv1.hqtvzb.com:9999/hls/world.m3u8
-[2026-12-16 02:04:38] ✅ 测速成功: http://utv1.hqtvzb.com:9999/hls/world.m3u8
-   速度: 257.81KB/s > 50KB/s | 数据量: 0.3KB | 总耗时: 1.81s
-[2026-12-16 02:04:40] ⚠️ 仅读取 0.1KB 数据: https://live5.tdm.com.mo/ch5/info_ch5.live/playlist.m3u8
-[2026-12-16 02:04:40] ✅ 测速成功: https://live5.tdm.com.mo/ch5/info_ch5.live/playlist.m3u8
-   速度: 135.74KB/s > 50KB/s | 数据量: 0.1KB | 总耗时: 2.23s
-[2026-12-16 02:04:41] ⚠️ 仅读取 0.0KB 数据: http://38.64.72.148:80/hls/modn/list/4007/playlist.m3u8
-[2026-12-16 02:04:41] ⚠️ 速度不足: http://38.64.72.148:80/hls/modn/list/4007/playlist.m3u8
-   速度: 0.98KB/s <= 50KB/s | 数据量: 0.0KB | 总耗时: 0.58s
-[2026-12-16 02:04:41] ⚠️ 仅读取 0.3KB 数据: http://61.221.215.25:8800/hls/9/index.m3u8
-[2026-12-16 02:04:41] ✅ 测速成功: http://61.221.215.25:8800/hls/9/index.m3u8
-   速度: 250.98KB/s > 50KB/s | 数据量: 0.3KB | 总耗时: 0.39s
-[2026-12-16 02:04:42] ⚠️ 仅读取 0.8KB 数据: http://www.dalitv.com.tw:4568/live/dali/index.m3u8
-[2026-12-16 02:04:42] ✅ 测速成功: http://www.dalitv.com.tw:4568/live/dali/index.m3u8
-   速度: 778.32KB/s > 50KB/s | 数据量: 0.8KB | 总耗时: 0.78s
-[2026-12-16 02:04:42] ⚠️ 仅读取 0.5KB 数据: http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8?zshijd$LRвҖўIPV4гҖҺзәҝи·Ҝ8гҖҸ
-[2026-12-16 02:04:42] ✅ 测速成功: http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8?zshijd$LRвҖўIPV4гҖҺзәҝи·Ҝ8гҖҸ
-   速度: 546.88KB/s > 50KB/s | 数据量: 0.5KB | 总耗时: 0.23s
-[2026-12-16 02:04:42] ⚠️ 仅读取 0.4KB 数据: https://3abn.bozztv.com/3abn2/Kids_live/smil:Kids_live.smil/playlist.m3u8
-[2026-12-16 02:04:42] ✅ 测速成功: https://3abn.bozztv.com/3abn2/Kids_live/smil:Kids_live.smil/playlist.m3u8
-   速度: 382.81KB/s > 50KB/s | 数据量: 0.4KB | 总耗时: 0.26s
-[2026-12-16 02:04:43] ⚠️ 仅读取 0.3KB 数据: https://w2.manasat.com/kkids/smil:kkids.smil/playlist.m3u8
-[2026-12-16 02:04:43] ✅ 测速成功: https://w2.manasat.com/kkids/smil:kkids.smil/playlist.m3u8
-   速度: 306.64KB/s > 50KB/s | 数据量: 0.3KB | 总耗时: 0.62s
-[2026-12-16 02:04:43] ⚠️ 仅读取 0.7KB 数据: https://liveprodusphoenixeast.akamaized.net/USPhx-HD/Channel-TX-USPhx-AWS-virginia-1/Source-USPhx-16k-1-s6lk2-BP-07-02-81ykIWnsMsg_live.m3u8
-[2026-12-16 02:04:43] ✅ 测速成功: https://liveprodusphoenixeast.akamaized.net/USPhx-HD/Channel-TX-USPhx-AWS-virginia-1/Source-USPhx-16k-1-s6lk2-BP-07-02-81ykIWnsMsg_live.m3u8
-   速度: 700.20KB/s > 50KB/s | 数据量: 0.7KB | 总耗时: 0.14s
-[2026-12-16 02:04:44] ⚠️ 仅读取 0.8KB 数据: https://nmxlive.akamaized.net/hls/live/529965/Live_1/index.m3u8
-[2026-12-16 02:04:44] ✅ 测速成功: https://nmxlive.akamaized.net/hls/live/529965/Live_1/index.m3u8
-   速度: 802.73KB/s > 50KB/s | 数据量: 0.8KB | 总耗时: 0.67s
-[2026-12-16 02:04:44] ⚠️ 仅读取 0.0KB 数据: http://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_6660.m3u8
-[2026-12-16 02:04:44] ⚠️ 速度不足: http://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_6660.m3u8
-   速度: 0.00KB/s <= 50KB/s | 数据量: 0.0KB | 总耗时: 0.18s
-[2026-12-16 02:04:44] ⚠️ 仅读取 0.5KB 数据: https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8
-[2026-12-16 02:04:44] ✅ 测速成功: https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8
-   速度: 546.88KB/s > 50KB/s | 数据量: 0.5KB | 总耗时: 0.02s
-[2026-12-16 02:04:44] ⚠️ 仅读取 41.3KB 数据: https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/stream05/streamPlaylist.m3u8
-[2026-12-16 02:04:44] ✅ 测速成功: https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/stream05/streamPlaylist.m3u8
-   速度: 41317.38KB/s > 50KB/s | 数据量: 41.3KB | 总耗时: 0.12s
-[2026-12-16 02:04:44] ⚠️ 仅读取 0.1KB 数据: http://iptv.4666888.xyz/iptv2A.php?id=7
-[2026-12-16 02:04:44] ✅ 测速成功: http://iptv.4666888.xyz/iptv2A.php?id=7
-   速度: 134.77KB/s > 50KB/s | 数据量: 0.1KB | 总耗时: 0.14s
-[2026-12-16 02:04:45] ⚠️ 仅读取 3.4KB 数据: https://o11.163189.xyz/stream/tvb/tvbp/
-[2026-12-16 02:04:45] ✅ 测速成功: https://o11.163189.xyz/stream/tvb/tvbp/
-   速度: 3429.69KB/s > 50KB/s | 数据量: 3.4KB | 总耗时: 0.65s
-[2026-12-16 02:04:46] ⚠️ 仅读取 0.3KB 数据: http://r.jdshipin.com/Voac4
-[2026-12-16 02:04:46] ✅ 测速成功: http://r.jdshipin.com/Voac4
-   速度: 263.67KB/s > 50KB/s | 数据量: 0.3KB | 总耗时: 0.57s
-[2026-12-16 02:04:46] ❌ 测速失败: https://cdn.163189.xyz/163189/viu
+[2026-12-16 16:57:09] ⚠️ 仅读取 0.3KB 数据: http://ottproxy2.ist.ooo/livehls/MOB-U1-NO/01.m3u8
+[2026-12-16 16:57:09] ✅ 测速成功: http://ottproxy2.ist.ooo/livehls/MOB-U1-NO/01.m3u8
+   速度: 328.12KB/s > 50KB/s | 数据量: 0.3KB | 总耗时: 0.61s
+[2026-12-16 16:57:10] ⚠️ 仅读取 0.3KB 数据: http://utv1.hqtvzb.com:9999/hls/world.m3u8
+[2026-12-16 16:57:10] ✅ 测速成功: http://utv1.hqtvzb.com:9999/hls/world.m3u8
+   速度: 263.67KB/s > 50KB/s | 数据量: 0.3KB | 总耗时: 0.97s
+[2026-12-16 16:57:12] ⚠️ 仅读取 0.1KB 数据: https://live5.tdm.com.mo/ch5/info_ch5.live/playlist.m3u8
+[2026-12-16 16:57:12] ✅ 测速成功: https://live5.tdm.com.mo/ch5/info_ch5.live/playlist.m3u8
+   速度: 136.72KB/s > 50KB/s | 数据量: 0.1KB | 总耗时: 2.39s
+[2026-12-16 16:57:12] ⚠️ 仅读取 0.0KB 数据: http://38.64.72.148:80/hls/modn/list/4007/playlist.m3u8
+[2026-12-16 16:57:12] ⚠️ 速度不足: http://38.64.72.148:80/hls/modn/list/4007/playlist.m3u8
+   速度: 0.98KB/s <= 50KB/s | 数据量: 0.0KB | 总耗时: 0.27s
+[2026-12-16 16:57:13] ⚠️ 仅读取 0.3KB 数据: http://61.221.215.25:8800/hls/9/index.m3u8
+[2026-12-16 16:57:13] ✅ 测速成功: http://61.221.215.25:8800/hls/9/index.m3u8
+   速度: 250.98KB/s > 50KB/s | 数据量: 0.3KB | 总耗时: 0.35s
+[2026-12-16 16:57:14] ⚠️ 仅读取 0.8KB 数据: http://www.dalitv.com.tw:4568/live/dali/index.m3u8
+[2026-12-16 16:57:14] ✅ 测速成功: http://www.dalitv.com.tw:4568/live/dali/index.m3u8
+   速度: 778.32KB/s > 50KB/s | 数据量: 0.8KB | 总耗时: 1.26s
+[2026-12-16 16:57:14] ⚠️ 仅读取 0.5KB 数据: http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8?zshijd$LRвҖўIPV4гҖҺзәҝи·Ҝ8гҖҸ
+[2026-12-16 16:57:14] ✅ 测速成功: http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8?zshijd$LRвҖўIPV4гҖҺзәҝи·Ҝ8гҖҸ
+   速度: 546.88KB/s > 50KB/s | 数据量: 0.5KB | 总耗时: 0.38s
+[2026-12-16 16:57:15] ⚠️ 仅读取 0.4KB 数据: https://3abn.bozztv.com/3abn2/Kids_live/smil:Kids_live.smil/playlist.m3u8
+[2026-12-16 16:57:15] ✅ 测速成功: https://3abn.bozztv.com/3abn2/Kids_live/smil:Kids_live.smil/playlist.m3u8
+   速度: 382.81KB/s > 50KB/s | 数据量: 0.4KB | 总耗时: 0.42s
+[2026-12-16 16:57:19] ⚠️ 仅读取 0.3KB 数据: https://w2.manasat.com/kkids/smil:kkids.smil/playlist.m3u8
+[2026-12-16 16:57:19] ✅ 测速成功: https://w2.manasat.com/kkids/smil:kkids.smil/playlist.m3u8
+   速度: 306.64KB/s > 50KB/s | 数据量: 0.3KB | 总耗时: 3.71s
+[2026-12-16 16:57:19] ⚠️ 仅读取 0.7KB 数据: https://liveprodusphoenixeast.akamaized.net/USPhx-HD/Channel-TX-USPhx-AWS-virginia-1/Source-USPhx-16k-1-s6lk2-BP-07-02-81ykIWnsMsg_live.m3u8
+[2026-12-16 16:57:19] ✅ 测速成功: https://liveprodusphoenixeast.akamaized.net/USPhx-HD/Channel-TX-USPhx-AWS-virginia-1/Source-USPhx-16k-1-s6lk2-BP-07-02-81ykIWnsMsg_live.m3u8
+   速度: 700.20KB/s > 50KB/s | 数据量: 0.7KB | 总耗时: 0.19s
+[2026-12-16 16:57:19] ⚠️ 仅读取 0.8KB 数据: https://nmxlive.akamaized.net/hls/live/529965/Live_1/index.m3u8
+[2026-12-16 16:57:19] ✅ 测速成功: https://nmxlive.akamaized.net/hls/live/529965/Live_1/index.m3u8
+   速度: 802.73KB/s > 50KB/s | 数据量: 0.8KB | 总耗时: 0.19s
+[2026-12-16 16:57:19] ⚠️ 仅读取 0.0KB 数据: http://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_6660.m3u8
+[2026-12-16 16:57:19] ⚠️ 速度不足: http://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_6660.m3u8
+   速度: 0.00KB/s <= 50KB/s | 数据量: 0.0KB | 总耗时: 0.34s
+[2026-12-16 16:57:20] ⚠️ 仅读取 0.5KB 数据: https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8
+[2026-12-16 16:57:20] ✅ 测速成功: https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8
+   速度: 546.88KB/s > 50KB/s | 数据量: 0.5KB | 总耗时: 0.27s
+[2026-12-16 16:57:20] ⚠️ 仅读取 42.6KB 数据: https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/stream05/streamPlaylist.m3u8
+[2026-12-16 16:57:20] ✅ 测速成功: https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/stream05/streamPlaylist.m3u8
+   速度: 42563.48KB/s > 50KB/s | 数据量: 42.6KB | 总耗时: 0.28s
+[2026-12-16 16:57:20] ⚠️ 仅读取 0.1KB 数据: http://iptv.4666888.xyz/iptv2A.php?id=7
+[2026-12-16 16:57:20] ✅ 测速成功: http://iptv.4666888.xyz/iptv2A.php?id=7
+   速度: 134.77KB/s > 50KB/s | 数据量: 0.1KB | 总耗时: 0.18s
+[2026-12-16 16:57:21] ⚠️ 仅读取 3.4KB 数据: https://o11.163189.xyz/stream/tvb/tvbp/
+[2026-12-16 16:57:21] ✅ 测速成功: https://o11.163189.xyz/stream/tvb/tvbp/
+   速度: 3429.69KB/s > 50KB/s | 数据量: 3.4KB | 总耗时: 0.80s
+[2026-12-16 16:57:21] ⚠️ 仅读取 0.3KB 数据: http://r.jdshipin.com/Voac4
+[2026-12-16 16:57:21] ✅ 测速成功: http://r.jdshipin.com/Voac4
+   速度: 263.67KB/s > 50KB/s | 数据量: 0.3KB | 总耗时: 0.67s
+[2026-12-16 16:57:22] ❌ 测速失败: https://cdn.163189.xyz/163189/viu
    错误: HTTPSConnectionPool(host='cdn.163189.xyz', port=443): Max retries exceeded with url: /163189/viu (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1018)'))) | 域名: cdn.163189.xyz:443
-[2026-12-16 02:04:46] ⚠️ 仅读取 3.4KB 数据: http://cdn.163189.xyz/163189/rthk32
-[2026-12-16 02:04:46] ✅ 测速成功: http://cdn.163189.xyz/163189/rthk32
-   速度: 3429.69KB/s > 50KB/s | 数据量: 3.4KB | 总耗时: 0.15s
-[2026-12-16 02:04:51] ❌ 测速失败: https://stream1.freetv.fun/20a385a5c465c7bbffb60b3309e265829208c3fbf4e3fd0eedbca1776b2c8f23.m3u8
+[2026-12-16 16:57:22] ⚠️ 仅读取 3.4KB 数据: http://cdn.163189.xyz/163189/rthk32
+[2026-12-16 16:57:22] ✅ 测速成功: http://cdn.163189.xyz/163189/rthk32
+   速度: 3429.69KB/s > 50KB/s | 数据量: 3.4KB | 总耗时: 0.21s
+[2026-12-16 16:57:27] ❌ 测速失败: https://stream1.freetv.fun/20a385a5c465c7bbffb60b3309e265829208c3fbf4e3fd0eedbca1776b2c8f23.m3u8
    错误: HTTPSConnectionPool(host='stream1.freetv.fun', port=443): Read timed out. (read timeout=5) | 域名: stream1.freetv.fun:443
-[2026-12-16 02:04:55] ⚠️ 仅读取 7.0KB 数据: https://cdn9.163189.xyz/smt3.1.1.php?id=phoenixinfo_hd
-[2026-12-16 02:04:55] ✅ 测速成功: https://cdn9.163189.xyz/smt3.1.1.php?id=phoenixinfo_hd
-   速度: 7020.51KB/s > 50KB/s | 数据量: 7.0KB | 总耗时: 3.66s
-[2026-12-16 02:04:55] ⚠️ 仅读取 3.4KB 数据: https://cdn8.163189.xyz/163189/lhdy
-[2026-12-16 02:04:55] ✅ 测速成功: https://cdn8.163189.xyz/163189/lhdy
-   速度: 3429.69KB/s > 50KB/s | 数据量: 3.4KB | 总耗时: 0.43s
-[2026-12-16 02:04:56] ⚠️ 仅读取 1.2KB 数据: http://feilong123.vip/409990236/tv.php?id=ssdy
-[2026-12-16 02:04:56] ✅ 测速成功: http://feilong123.vip/409990236/tv.php?id=ssdy
-   速度: 1202.15KB/s > 50KB/s | 数据量: 1.2KB | 总耗时: 1.01s
-[2026-12-16 02:04:56] ❌ 测速失败: https://cdn6.163189.xyz/163189/fct4k
+[2026-12-16 16:57:29] ⚠️ 仅读取 7.0KB 数据: https://cdn9.163189.xyz/smt3.1.1.php?id=phoenixinfo_hd
+[2026-12-16 16:57:29] ✅ 测速成功: https://cdn9.163189.xyz/smt3.1.1.php?id=phoenixinfo_hd
+   速度: 7025.39KB/s > 50KB/s | 数据量: 7.0KB | 总耗时: 2.47s
+[2026-12-16 16:57:30] ⚠️ 仅读取 3.4KB 数据: https://cdn8.163189.xyz/163189/lhdy
+[2026-12-16 16:57:30] ✅ 测速成功: https://cdn8.163189.xyz/163189/lhdy
+   速度: 3429.69KB/s > 50KB/s | 数据量: 3.4KB | 总耗时: 0.83s
+[2026-12-16 16:57:31] ⚠️ 仅读取 1.2KB 数据: http://feilong123.vip/409990236/tv.php?id=ssdy
+[2026-12-16 16:57:31] ✅ 测速成功: http://feilong123.vip/409990236/tv.php?id=ssdy
+   速度: 1202.15KB/s > 50KB/s | 数据量: 1.2KB | 总耗时: 1.00s
+[2026-12-16 16:57:31] ❌ 测速失败: https://cdn6.163189.xyz/163189/fct4k
    错误: HTTPSConnectionPool(host='cdn6.163189.xyz', port=443): Max retries exceeded with url: /163189/fct4k (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1018)'))) | 域名: cdn6.163189.xyz:443
-[2026-12-16 02:04:56] ⚠️ 仅读取 3.4KB 数据: http://cdn6.163189.xyz/163189/amty
-[2026-12-16 02:04:56] ✅ 测速成功: http://cdn6.163189.xyz/163189/amty
+[2026-12-16 16:57:32] ⚠️ 仅读取 3.4KB 数据: http://cdn6.163189.xyz/163189/amty
+[2026-12-16 16:57:32] ✅ 测速成功: http://cdn6.163189.xyz/163189/amty
    速度: 3429.69KB/s > 50KB/s | 数据量: 3.4KB | 总耗时: 0.15s
-[2026-12-16 02:04:57] ⚠️ 仅读取 4.7KB 数据: http://tl.061833.xyz/tl/popc
-[2026-12-16 02:04:57] ✅ 测速成功: http://tl.061833.xyz/tl/popc
-   速度: 4717.77KB/s > 50KB/s | 数据量: 4.7KB | 总耗时: 0.60s
-[2026-12-16 02:04:59] ⚠️ 仅读取 0.3KB 数据: http://8.138.7.223/tv/cwjd.php
-[2026-12-16 02:04:59] ✅ 测速成功: http://8.138.7.223/tv/cwjd.php
-   速度: 333.98KB/s > 50KB/s | 数据量: 0.3KB | 总耗时: 2.47s
-[2026-12-16 02:04:59] ⚠️ 仅读取 7.6KB 数据: http://mytv.cdn.loc.cc/o12.php?id=fct
-[2026-12-16 02:04:59] ✅ 测速成功: http://mytv.cdn.loc.cc/o12.php?id=fct
-   速度: 7608.40KB/s > 50KB/s | 数据量: 7.6KB | 总耗时: 0.08s
-[2026-12-16 02:05:00] ❌ 测速失败: https://6.cdn.loc.cc/163189.php?id=tvbd
+[2026-12-16 16:57:32] ⚠️ 仅读取 4.7KB 数据: http://tl.061833.xyz/tl/popc
+[2026-12-16 16:57:32] ✅ 测速成功: http://tl.061833.xyz/tl/popc
+   速度: 4718.75KB/s > 50KB/s | 数据量: 4.7KB | 总耗时: 0.41s
+[2026-12-16 16:57:40] ❌ 测速失败: http://8.138.7.223/tv/cwjd.php
+   错误: HTTPSConnectionPool(host='alicdn-gehua-live.5gtv.com.cn', port=443): Max retries exceeded with url: /live/CBN_XP_cwjdHD.m3u8?sourcenet=GEHUA&nonstr=46cd7f74-cc70-4ca4-ac58-ebce216c1da8&term=1797443791151&timestamp=1797440191151&sign=d59be38a15e233850600a3e11be26713&t=1&v=206&auth_key=1797440191-0-0-a3d460e6914952910da9e7687a9c5004 (Caused by ConnectTimeoutError(<HTTPSConnection(host='alicdn-gehua-live.5gtv.com.cn', port=443) at 0x77e765183a10>, 'Connection to alicdn-gehua-live.5gtv.com.cn timed out. (connect timeout=3.05)')) | 域名: 8.138.7.223:80
+[2026-12-16 16:57:40] ⚠️ 仅读取 7.6KB 数据: http://mytv.cdn.loc.cc/o12.php?id=fct
+[2026-12-16 16:57:40] ✅ 测速成功: http://mytv.cdn.loc.cc/o12.php?id=fct
+   速度: 7609.38KB/s > 50KB/s | 数据量: 7.6KB | 总耗时: 0.06s
+[2026-12-16 16:57:41] ❌ 测速失败: https://6.cdn.loc.cc/163189.php?id=tvbd
    错误: HTTPSConnectionPool(host='6.cdn.loc.cc', port=443): Max retries exceeded with url: /163189.php?id=tvbd (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1018)'))) | 域名: 6.cdn.loc.cc:443
-[2026-12-16 02:05:10] ❌ 测速失败: https://live3.tdm.com.mo/ch3/ch3.live/playlist.m3u8
-   错误: HTTPSConnectionPool(host='live3.tdm.com.mo', port=443): Max retries exceeded with url: /ch3/ch3.live/playlist.m3u8 (Caused by ConnectTimeoutError(<HTTPSConnection(host='live3.tdm.com.mo', port=443) at 0x71872a2f4d90>, 'Connection to live3.tdm.com.mo timed out. (connect timeout=3.05)')) | 域名: live3.tdm.com.mo:443
-[2026-12-16 02:05:11] ✅ 测速成功: http://211.72.174.95:8138/0.ts
-   速度: 134.88KB/s > 50KB/s | 数据量: 104.0KB | 总耗时: 1.16s
-[2026-12-16 02:05:12] ✅ 测速成功: http://211.72.174.95:8115/0.ts
-   速度: 136.45KB/s > 50KB/s | 数据量: 104.0KB | 总耗时: 1.15s
-[2026-12-16 02:05:13] ✅ 测速成功: http://211.72.174.95:8117/0.ts
-   速度: 178.50KB/s > 50KB/s | 数据量: 104.0KB | 总耗时: 0.96s
-[2026-12-16 02:05:14] ✅ 测速成功: http://211.72.174.95:8113/0.ts
-   速度: 138.28KB/s > 50KB/s | 数据量: 104.0KB | 总耗时: 1.14s
-[2026-12-16 02:05:15] ✅ 测速成功: http://211.72.174.95:8114/0.ts
-   速度: 173.75KB/s > 50KB/s | 数据量: 104.0KB | 总耗时: 0.99s
-[2026-12-16 02:05:16] ✅ 测速成功: http://211.72.174.95:8116/0.ts
-   速度: 135.41KB/s > 50KB/s | 数据量: 104.0KB | 总耗时: 1.16s
-[2026-12-16 02:05:17] ✅ 测速成功: http://211.72.174.95:8112/0.ts
-   速度: 166.47KB/s > 50KB/s | 数据量: 104.0KB | 总耗时: 1.02s
-[2026-12-16 02:05:17] ⚠️ 仅读取 0.7KB 数据: https://zoomoo-samsungau.amagi.tv/playlist.m3u8
-[2026-12-16 02:05:17] ✅ 测速成功: https://zoomoo-samsungau.amagi.tv/playlist.m3u8
-   速度: 712.89KB/s > 50KB/s | 数据量: 0.7KB | 总耗时: 0.25s
-[2026-12-16 02:05:18] ⚠️ 仅读取 0.5KB 数据: https://appletree-mytime-samsungmexico.amagi.tv/playlist.m3u8
-[2026-12-16 02:05:18] ✅ 测速成功: https://appletree-mytime-samsungmexico.amagi.tv/playlist.m3u8
-   速度: 548.83KB/s > 50KB/s | 数据量: 0.5KB | 总耗时: 0.12s
-[2026-12-16 02:05:18] ⚠️ 仅读取 49.6KB 数据: https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/t=3840/v=pv14/b=5070016/main.m3u8
-[2026-12-16 02:05:18] ✅ 测速成功: https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/t=3840/v=pv14/b=5070016/main.m3u8
-   速度: 3282.22KB/s > 50KB/s | 数据量: 49.6KB | 总耗时: 0.37s
-[2026-12-16 02:05:21] ❌ 测速失败: https://cbsn-dal.cbsnstream.cbsnews.com/out/v1/ffa98bbf7d2b4c038c229bd4d9122708/master.m3u8
-   错误: HTTPSConnectionPool(host='cbsn-dal.cbsnstream.cbsnews.com', port=443): Read timed out. (read timeout=3.05) | 域名: cbsn-dal.cbsnstream.cbsnews.com:443
-[2026-12-16 02:05:21] ⚠️ 仅读取 0.6KB 数据: https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index_5.m3u8
-[2026-12-16 02:05:21] ✅ 测速成功: https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index_5.m3u8
-   速度: 579.10KB/s > 50KB/s | 数据量: 0.6KB | 总耗时: 0.31s
-[2026-12-16 02:05:27] ❌ 测速失败: http://lb.streaming.sk/fashiontv/stream/chunklist_w1702070444.m3u8
+[2026-12-16 16:57:51] ❌ 测速失败: https://live3.tdm.com.mo/ch3/ch3.live/playlist.m3u8
+   错误: HTTPSConnectionPool(host='live3.tdm.com.mo', port=443): Max retries exceeded with url: /ch3/ch3.live/playlist.m3u8 (Caused by ConnectTimeoutError(<HTTPSConnection(host='live3.tdm.com.mo', port=443) at 0x77e765190410>, 'Connection to live3.tdm.com.mo timed out. (connect timeout=3.05)')) | 域名: live3.tdm.com.mo:443
+[2026-12-16 16:57:52] ✅ 测速成功: http://211.72.174.95:8138/0.ts
+   速度: 190.72KB/s > 50KB/s | 数据量: 104.0KB | 总耗时: 0.90s
+[2026-12-16 16:57:53] ✅ 测速成功: http://211.72.174.95:8115/0.ts
+   速度: 186.08KB/s > 50KB/s | 数据量: 104.0KB | 总耗时: 0.90s
+[2026-12-16 16:57:54] ✅ 测速成功: http://211.72.174.95:8117/0.ts
+   速度: 203.00KB/s > 50KB/s | 数据量: 104.0KB | 总耗时: 0.86s
+[2026-12-16 16:57:55] ✅ 测速成功: http://211.72.174.95:8113/0.ts
+   速度: 192.64KB/s > 50KB/s | 数据量: 104.0KB | 总耗时: 0.88s
+[2026-12-16 16:57:56] ✅ 测速成功: http://211.72.174.95:8114/0.ts
+   速度: 152.75KB/s > 50KB/s | 数据量: 104.0KB | 总耗时: 1.03s
+[2026-12-16 16:57:57] ✅ 测速成功: http://211.72.174.95:8116/0.ts
+   速度: 197.73KB/s > 50KB/s | 数据量: 104.0KB | 总耗时: 0.87s
+[2026-12-16 16:57:58] ✅ 测速成功: http://211.72.174.95:8112/0.ts
+   速度: 175.28KB/s > 50KB/s | 数据量: 104.0KB | 总耗时: 0.93s
+[2026-12-16 16:57:58] ⚠️ 仅读取 0.7KB 数据: https://zoomoo-samsungau.amagi.tv/playlist.m3u8
+[2026-12-16 16:57:58] ✅ 测速成功: https://zoomoo-samsungau.amagi.tv/playlist.m3u8
+   速度: 712.89KB/s > 50KB/s | 数据量: 0.7KB | 总耗时: 0.36s
+[2026-12-16 16:57:58] ⚠️ 仅读取 0.5KB 数据: https://appletree-mytime-samsungmexico.amagi.tv/playlist.m3u8
+[2026-12-16 16:57:58] ✅ 测速成功: https://appletree-mytime-samsungmexico.amagi.tv/playlist.m3u8
+   速度: 548.83KB/s > 50KB/s | 数据量: 0.5KB | 总耗时: 0.25s
+[2026-12-16 16:57:58] ⚠️ 仅读取 49.6KB 数据: https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/t=3840/v=pv14/b=5070016/main.m3u8
+[2026-12-16 16:57:58] ✅ 测速成功: https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/t=3840/v=pv14/b=5070016/main.m3u8
+   速度: 49592.77KB/s > 50KB/s | 数据量: 49.6KB | 总耗时: 0.24s
+[2026-12-16 16:57:59] ⚠️ 仅读取 0.9KB 数据: https://cbsn-dal.cbsnstream.cbsnews.com/out/v1/ffa98bbf7d2b4c038c229bd4d9122708/master.m3u8
+[2026-12-16 16:57:59] ✅ 测速成功: https://cbsn-dal.cbsnstream.cbsnews.com/out/v1/ffa98bbf7d2b4c038c229bd4d9122708/master.m3u8
+   速度: 892.58KB/s > 50KB/s | 数据量: 0.9KB | 总耗时: 0.50s
+[2026-12-16 16:57:59] ⚠️ 仅读取 0.6KB 数据: https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index_5.m3u8
+[2026-12-16 16:57:59] ✅ 测速成功: https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index_5.m3u8
+   速度: 579.10KB/s > 50KB/s | 数据量: 0.6KB | 总耗时: 0.34s
+[2026-12-16 16:58:05] ❌ 测速失败: http://lb.streaming.sk/fashiontv/stream/chunklist_w1702070444.m3u8
    错误: HTTPConnectionPool(host='lb.streaming.sk', port=80): Read timed out. (read timeout=5) | 域名: lb.streaming.sk:80
-[2026-12-16 02:05:27] ⚠️ 仅读取 0.4KB 数据: https://d7x8z4yuq42qn.cloudfront.net/index_7.m3u8
-[2026-12-16 02:05:27] ✅ 测速成功: https://d7x8z4yuq42qn.cloudfront.net/index_7.m3u8
-   速度: 443.36KB/s > 50KB/s | 数据量: 0.4KB | 总耗时: 0.07s
-[2026-12-16 02:05:29] ⚠️ 仅读取 0.1KB 数据: http://liveko24-manminglobal3.ktcdn.co.kr/liveko24/gcnko_high/playlist.m3u8
-[2026-12-16 02:05:29] ⚠️ 速度不足: http://liveko24-manminglobal3.ktcdn.co.kr/liveko24/gcnko_high/playlist.m3u8
-   速度: 7.99KB/s <= 50KB/s | 数据量: 0.1KB | 总耗时: 2.09s
-[2026-12-16 02:05:30] ⚠️ 仅读取 0.1KB 数据: https://ebsonair.ebs.co.kr/groundwavefamilypc/familypc1m/playlist.m3u8
-[2026-12-16 02:05:30] ✅ 测速成功: https://ebsonair.ebs.co.kr/groundwavefamilypc/familypc1m/playlist.m3u8
-   速度: 123.05KB/s > 50KB/s | 数据量: 0.1KB | 总耗时: 1.64s
-[2026-12-16 02:05:32] ⚠️ 仅读取 0.1KB 数据: http://ebsonairios.ebs.co.kr/ebs2tablet500k/tablet500k/ebs2tablet500k.index.m3u8?zshijd
-[2026-12-16 02:05:32] ✅ 测速成功: http://ebsonairios.ebs.co.kr/ebs2tablet500k/tablet500k/ebs2tablet500k.index.m3u8?zshijd
-   速度: 128.91KB/s > 50KB/s | 数据量: 0.1KB | 总耗时: 1.22s
-[2026-12-16 02:05:35] ⚠️ 仅读取 0.4KB 数据: https://cdntv.tbs.seoul.kr/tbs/tbs_tv_web.smil/playlist.m3u8
-[2026-12-16 02:05:35] ✅ 测速成功: https://cdntv.tbs.seoul.kr/tbs/tbs_tv_web.smil/playlist.m3u8
-   速度: 422.85KB/s > 50KB/s | 数据量: 0.4KB | 总耗时: 3.00s
-[2026-12-16 02:05:35] ⚠️ 仅读取 0.4KB 数据: http://113.25.252.226:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
-[2026-12-16 02:05:35] ✅ 测速成功: http://113.25.252.226:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
-   速度: 422.85KB/s > 50KB/s | 数据量: 0.4KB | 总耗时: 0.69s
-[2026-12-16 02:05:36] ⚠️ 仅读取 0.1KB 数据: https://v3.mediacast.hk/webcast/bshdlive-pc/playlist.m3u8
-[2026-12-16 02:05:36] ✅ 测速成功: https://v3.mediacast.hk/webcast/bshdlive-pc/playlist.m3u8
-   速度: 147.46KB/s > 50KB/s | 数据量: 0.1KB | 总耗时: 1.13s
-[2026-12-16 02:05:37] ⚠️ 仅读取 0.5KB 数据: https://rthktv33-live.akamaized.net/hls/live/2101641/RTHKTV33/stream04/streamPlaylist.m3u8
-[2026-12-16 02:05:37] ✅ 测速成功: https://rthktv33-live.akamaized.net/hls/live/2101641/RTHKTV33/stream04/streamPlaylist.m3u8
-   速度: 450.20KB/s > 50KB/s | 数据量: 0.5KB | 总耗时: 0.17s
-[2026-12-16 02:05:37] ⚠️ 仅读取 0.5KB 数据: https://rthktv34-live.akamaized.net/hls/live/2101642/RTHKTV34/stream04/streamPlaylist.m3u8
-[2026-12-16 02:05:37] ✅ 测速成功: https://rthktv34-live.akamaized.net/hls/live/2101642/RTHKTV34/stream04/streamPlaylist.m3u8
-   速度: 452.15KB/s > 50KB/s | 数据量: 0.5KB | 总耗时: 0.20s
-[2026-12-16 02:05:37] ⚠️ 仅读取 0.5KB 数据: https://rthktv35-live.akamaized.net/hls/live/2101643/RTHKTV35/stream02/streamPlaylist.m3u8
-[2026-12-16 02:05:37] ✅ 测速成功: https://rthktv35-live.akamaized.net/hls/live/2101643/RTHKTV35/stream02/streamPlaylist.m3u8
-   速度: 450.20KB/s > 50KB/s | 数据量: 0.5KB | 总耗时: 0.29s
-[2026-12-16 02:05:40] ❌ 测速失败: http://111.48.34.153/000000000000/PLTV/88888888/224/3221230563/1.m3u8
-   错误: HTTPConnectionPool(host='111.48.34.153', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230563/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.153', port=80) at 0x71872a2fcd50>, 'Connection to 111.48.34.153 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.153:80
-[2026-12-16 02:05:43] ❌ 测速失败: http://111.48.34.221/000000000000/PLTV/88888888/224/3221230359/1.m3u8
-   错误: HTTPConnectionPool(host='111.48.34.221', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230359/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.221', port=80) at 0x718726fae190>, 'Connection to 111.48.34.221 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.221:80
-[2026-12-16 02:05:46] ❌ 测速失败: http://111.48.34.212/000000000000/PLTV/88888888/224/3221230150/1.m3u8
-   错误: HTTPConnectionPool(host='111.48.34.212', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230150/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.212', port=80) at 0x71872a920050>, 'Connection to 111.48.34.212 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.212:80
-[2026-12-16 02:05:49] ❌ 测速失败: http://111.48.34.191/000000000000/PLTV/88888888/224/3221230489/1.m3u8
-   错误: HTTPConnectionPool(host='111.48.34.191', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230489/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.191', port=80) at 0x71872a2fda50>, 'Connection to 111.48.34.191 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.191:80
-[2026-12-16 02:05:52] ❌ 测速失败: http://111.48.34.152/000000000000/PLTV/88888888/224/3221230530/1.m3u8
-   错误: HTTPConnectionPool(host='111.48.34.152', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230530/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.152', port=80) at 0x71872a2fdf10>, 'Connection to 111.48.34.152 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.152:80
-[2026-12-16 02:05:55] ❌ 测速失败: http://111.48.34.155/000000000000/PLTV/88888888/224/3221230585/1.m3u8
-   错误: HTTPConnectionPool(host='111.48.34.155', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230585/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.155', port=80) at 0x71872a2fe990>, 'Connection to 111.48.34.155 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.155:80
-[2026-12-16 02:05:59] ❌ 测速失败: http://111.48.34.146/000000000000/PLTV/88888888/224/3221230455/1.m3u8
-   错误: HTTPConnectionPool(host='111.48.34.146', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230455/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.146', port=80) at 0x71872a964e90>, 'Connection to 111.48.34.146 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.146:80
-[2026-12-16 02:06:02] ❌ 测速失败: http://111.48.34.181/000000000000/PLTV/88888888/224/3221230451/1.m3u8
-   错误: HTTPConnectionPool(host='111.48.34.181', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230451/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.181', port=80) at 0x71872a9655d0>, 'Connection to 111.48.34.181 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.181:80
-[2026-12-16 02:06:05] ❌ 测速失败: http://111.48.34.193/000000000000/PLTV/88888888/224/3221230442/1.m3u8
-   错误: HTTPConnectionPool(host='111.48.34.193', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230442/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.193', port=80) at 0x71872a2f7b50>, 'Connection to 111.48.34.193 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.193:80
-[2026-12-16 02:06:08] ❌ 测速失败: http://111.48.34.226/000000000000/PLTV/88888888/224/3221230445/1.m3u8
-   错误: HTTPConnectionPool(host='111.48.34.226', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230445/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.226', port=80) at 0x71872a9215d0>, 'Connection to 111.48.34.226 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.226:80
-[2026-12-16 02:06:11] ❌ 测速失败: http://111.48.34.223/000000000000/PLTV/88888888/224/3221230330/1.m3u8
-   错误: HTTPConnectionPool(host='111.48.34.223', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230330/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.223', port=80) at 0x718726fae450>, 'Connection to 111.48.34.223 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.223:80
-[2026-12-16 02:06:14] ❌ 测速失败: http://111.48.34.211/000000000000/PLTV/88888888/224/3221230363/1.m3u8
-   错误: HTTPConnectionPool(host='111.48.34.211', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230363/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.211', port=80) at 0x71872a2fe850>, 'Connection to 111.48.34.211 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.211:80
-[2026-12-16 02:06:17] ❌ 测速失败: http://111.48.34.232/000000000000/PLTV/88888888/224/3221230493/1.m3u8
-   错误: HTTPConnectionPool(host='111.48.34.232', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230493/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.232', port=80) at 0x71872a961990>, 'Connection to 111.48.34.232 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.232:80
-[2026-12-16 02:06:20] ❌ 测速失败: http://111.48.34.233/000000000000/PLTV/88888888/224/3221230447/1.m3u8
-   错误: HTTPConnectionPool(host='111.48.34.233', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230447/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.233', port=80) at 0x71872a900fd0>, 'Connection to 111.48.34.233 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.233:80
-[2026-12-16 02:06:23] ❌ 测速失败: http://111.48.34.210/000000000000/PLTV/88888888/224/3221230571/1.m3u8
-   错误: HTTPConnectionPool(host='111.48.34.210', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230571/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.210', port=80) at 0x71872a923290>, 'Connection to 111.48.34.210 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.210:80
-[2026-12-16 02:06:26] ❌ 测速失败: http://111.48.34.169/000000000000/PLTV/88888888/224/3221230541/1.m3u8
-   错误: HTTPConnectionPool(host='111.48.34.169', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230541/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.169', port=80) at 0x71872a2f5290>, 'Connection to 111.48.34.169 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.169:80
-[2026-12-16 02:06:29] ❌ 测速失败: http://111.48.34.162/000000000000/PLTV/88888888/224/3221230482/1.m3u8
-   错误: HTTPConnectionPool(host='111.48.34.162', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230482/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.162', port=80) at 0x71872a2f4cd0>, 'Connection to 111.48.34.162 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.162:80
-[2026-12-16 02:06:32] ❌ 测速失败: http://111.48.34.165/000000000000/PLTV/88888888/224/3221230543/1.m3u8
-   错误: HTTPConnectionPool(host='111.48.34.165', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230543/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.165', port=80) at 0x71872a2f5a50>, 'Connection to 111.48.34.165 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.165:80
-[2026-12-16 02:06:35] ❌ 测速失败: http://111.48.34.183/000000000000/PLTV/88888888/224/3221230139/1.m3u8
-   错误: HTTPConnectionPool(host='111.48.34.183', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230139/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.183', port=80) at 0x71872a966d90>, 'Connection to 111.48.34.183 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.183:80
-[2026-12-16 02:06:38] ❌ 测速失败: http://111.48.34.230/000000001000/PLTV/88888888/224/3221230571/1.m3u8
-   错误: HTTPConnectionPool(host='111.48.34.230', port=80): Max retries exceeded with url: /000000001000/PLTV/88888888/224/3221230571/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.230', port=80) at 0x71872a967f50>, 'Connection to 111.48.34.230 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.230:80
-[2026-12-16 02:06:41] ❌ 测速失败: http://111.48.34.185/000000000000/PLTV/88888888/224/3221230498/1.m3u8
-   错误: HTTPConnectionPool(host='111.48.34.185', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230498/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.185', port=80) at 0x71872a2f5a50>, 'Connection to 111.48.34.185 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.185:80
-[2026-12-16 02:06:44] ❌ 测速失败: http://111.48.34.168/000000000000/PLTV/88888888/224/3221230492/1.m3u8
-   错误: HTTPConnectionPool(host='111.48.34.168', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230492/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.168', port=80) at 0x71872a965e10>, 'Connection to 111.48.34.168 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.168:80
-[2026-12-16 02:06:47] ❌ 测速失败: http://111.48.34.219/000000000000/PLTV/88888888/224/3221229739/1.m3u8
-   错误: HTTPConnectionPool(host='111.48.34.219', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221229739/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.219', port=80) at 0x71872a9157d0>, 'Connection to 111.48.34.219 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.219:80
-[2026-12-16 02:06:50] ❌ 测速失败: http://111.48.34.187/000000000000/PLTV/88888888/224/3221230448/1.m3u8
-   错误: HTTPConnectionPool(host='111.48.34.187', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230448/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.187', port=80) at 0x71872a966290>, 'Connection to 111.48.34.187 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.187:80
-[2026-12-16 02:06:53] ❌ 测速失败: http://111.48.34.190/000000000000/PLTV/88888888/224/3221230501/1.m3u8
-   错误: HTTPConnectionPool(host='111.48.34.190', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230501/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.190', port=80) at 0x71872a965f10>, 'Connection to 111.48.34.190 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.190:80
-[2026-12-16 02:06:57] ❌ 测速失败: http://111.48.34.178/000000000000/PLTV/88888888/224/3221230503/1.m3u8
-   错误: HTTPConnectionPool(host='111.48.34.178', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230503/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.178', port=80) at 0x71872a923a90>, 'Connection to 111.48.34.178 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.178:80
-[2026-12-16 02:07:00] ❌ 测速失败: http://111.48.34.164/000000000000/PLTV/88888888/224/3221229752/1.m3u8
-   错误: HTTPConnectionPool(host='111.48.34.164', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221229752/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.164', port=80) at 0x718726faca90>, 'Connection to 111.48.34.164 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.164:80
-[2026-12-16 02:07:03] ❌ 测速失败: http://111.48.34.186/000000000000/PLTV/88888888/224/3221230507/1.m3u8
-   错误: HTTPConnectionPool(host='111.48.34.186', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230507/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.186', port=80) at 0x71872a2fd0d0>, 'Connection to 111.48.34.186 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.186:80
-[2026-12-16 02:07:06] ❌ 测速失败: http://111.48.34.147/000000000000/PLTV/88888888/224/3221230511/1.m3u8
-   错误: HTTPConnectionPool(host='111.48.34.147', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230511/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.147', port=80) at 0x71872a965310>, 'Connection to 111.48.34.147 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.147:80
-[2026-12-16 02:07:09] ❌ 测速失败: http://111.48.34.220/000000000000/PLTV/88888888/224/3221230637/1.m3u8
-   错误: HTTPConnectionPool(host='111.48.34.220', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230637/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.220', port=80) at 0x71872a966590>, 'Connection to 111.48.34.220 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.220:80
-[2026-12-16 02:07:12] ❌ 测速失败: http://111.48.246.74/000000001000/PLTV/88888888/224/3221230441/1.m3u8
-   错误: HTTPConnectionPool(host='111.48.246.74', port=80): Max retries exceeded with url: /000000001000/PLTV/88888888/224/3221230441/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.246.74', port=80) at 0x71872a967050>, 'Connection to 111.48.246.74 timed out. (connect timeout=3.05)')) | 域名: 111.48.246.74:80
-[2026-12-16 02:07:15] ❌ 测速失败: http://111.48.34.177/000000000000/PLTV/88888888/224/3221230519/1.m3u8
-   错误: HTTPConnectionPool(host='111.48.34.177', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230519/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.177', port=80) at 0x71872a967350>, 'Connection to 111.48.34.177 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.177:80
-[2026-12-16 02:07:18] ❌ 测速失败: http://111.48.34.189/000000000000/PLTV/88888888/224/3221230140/1.m3u8
-   错误: HTTPConnectionPool(host='111.48.34.189', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230140/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.189', port=80) at 0x71872a2f53d0>, 'Connection to 111.48.34.189 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.189:80
-[2026-12-16 02:07:21] ❌ 测速失败: http://111.48.34.158/000000000000/PLTV/88888888/224/3221230138/1.m3u8
-   错误: HTTPConnectionPool(host='111.48.34.158', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230138/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.158', port=80) at 0x71872a2f6e50>, 'Connection to 111.48.34.158 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.158:80
-[2026-12-16 02:07:24] ❌ 测速失败: http://111.48.34.225/000000000000/PLTV/88888888/224/3221230464/1.m3u8
-   错误: HTTPConnectionPool(host='111.48.34.225', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230464/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.225', port=80) at 0x71872a2f7590>, 'Connection to 111.48.34.225 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.225:80
-[2026-12-16 02:07:27] ❌ 测速失败: http://111.48.34.179/000000000000/PLTV/88888888/224/3221230462/1.m3u8
-   错误: HTTPConnectionPool(host='111.48.34.179', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230462/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.179', port=80) at 0x71872a2f7790>, 'Connection to 111.48.34.179 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.179:80
-[2026-12-16 02:07:30] ❌ 测速失败: http://111.48.34.180/000000000000/PLTV/88888888/224/3221230361/1.m3u8
-   错误: HTTPConnectionPool(host='111.48.34.180', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230361/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.180', port=80) at 0x71872a2f4e10>, 'Connection to 111.48.34.180 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.180:80
-[2026-12-16 02:07:33] ❌ 测速失败: http://111.48.34.215/000000000000/PLTV/88888888/224/3221230709/1.m3u8
-   错误: HTTPConnectionPool(host='111.48.34.215', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230709/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.215', port=80) at 0x7187298b1490>, 'Connection to 111.48.34.215 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.215:80
-[2026-12-16 02:07:36] ❌ 测速失败: http://111.48.34.196/000000000000/PLTV/88888888/224/3221230036/1.m3u8
-   错误: HTTPConnectionPool(host='111.48.34.196', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230036/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.196', port=80) at 0x7187298b0e90>, 'Connection to 111.48.34.196 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.196:80
-[2026-12-16 02:07:39] ❌ 测速失败: http://111.48.34.175/000000000000/PLTV/88888888/224/3221230713/1.m3u8
-   错误: HTTPConnectionPool(host='111.48.34.175', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230713/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.175', port=80) at 0x71872a920f10>, 'Connection to 111.48.34.175 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.175:80
-[2026-12-16 02:07:42] ❌ 测速失败: http://111.48.34.222/000000000000/PLTV/88888888/224/3221230711/1.m3u8
-   错误: HTTPConnectionPool(host='111.48.34.222', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230711/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.222', port=80) at 0x71872a2fdb90>, 'Connection to 111.48.34.222 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.222:80
-[2026-12-16 02:07:45] ❌ 测速失败: http://111.48.34.203/000000000000/PLTV/88888888/224/3221230659/1.m3u8
-   错误: HTTPConnectionPool(host='111.48.34.203', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230659/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.203', port=80) at 0x71872a965510>, 'Connection to 111.48.34.203 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.203:80
-[2026-12-16 02:07:48] ❌ 测速失败: http://111.48.34.229/000000000000/PLTV/88888888/224/3221230410/1.m3u8
-   错误: HTTPConnectionPool(host='111.48.34.229', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230410/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.229', port=80) at 0x71872a967390>, 'Connection to 111.48.34.229 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.229:80
-[2026-12-16 02:07:52] ❌ 测速失败: http://111.48.34.154/000000000000/PLTV/88888888/224/3221230555/1.m3u8
-   错误: HTTPConnectionPool(host='111.48.34.154', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230555/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.154', port=80) at 0x71872a2f6490>, 'Connection to 111.48.34.154 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.154:80
-[2026-12-16 02:07:55] ❌ 测速失败: http://111.48.34.216/000000000000/PLTV/88888888/224/3221230459/1.m3u8
-   错误: HTTPConnectionPool(host='111.48.34.216', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230459/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.216', port=80) at 0x71872a2f6ad0>, 'Connection to 111.48.34.216 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.216:80
-[2026-12-16 02:07:58] ❌ 测速失败: http://111.48.34.170/000000000000/PLTV/88888888/224/3221230523/1.m3u8
-   错误: HTTPConnectionPool(host='111.48.34.170', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230523/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.170', port=80) at 0x71872a2fd310>, 'Connection to 111.48.34.170 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.170:80
-[2026-12-16 02:08:01] ❌ 测速失败: http://111.48.34.163/000000000000/PLTV/88888888/224/3221230626/1.m3u8
-   错误: HTTPConnectionPool(host='111.48.34.163', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230626/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.163', port=80) at 0x71872a9142d0>, 'Connection to 111.48.34.163 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.163:80
-[2026-12-16 02:08:04] ❌ 测速失败: http://111.48.34.234/000000000000/PLTV/88888888/224/3221230434/1.m3u8
-   错误: HTTPConnectionPool(host='111.48.34.234', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230434/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.234', port=80) at 0x71872a967410>, 'Connection to 111.48.34.234 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.234:80
-[2026-12-16 02:08:07] ❌ 测速失败: http://111.48.34.188/000000000000/PLTV/88888888/224/3221230483/1.m3u8
-   错误: HTTPConnectionPool(host='111.48.34.188', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230483/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.188', port=80) at 0x71872a966610>, 'Connection to 111.48.34.188 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.188:80
-[2026-12-16 02:08:10] ❌ 测速失败: http://111.48.34.150/000000000000/PLTV/88888888/224/3221230647/1.m3u8
-   错误: HTTPConnectionPool(host='111.48.34.150', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230647/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.150', port=80) at 0x718726fe0ad0>, 'Connection to 111.48.34.150 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.150:80
-[2026-12-16 02:08:13] ❌ 测速失败: http://111.48.34.208/000000000000/PLTV/88888888/224/3221230584/1.m3u8
-   错误: HTTPConnectionPool(host='111.48.34.208', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230584/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.208', port=80) at 0x71872a961f50>, 'Connection to 111.48.34.208 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.208:80
-[2026-12-16 02:08:16] ❌ 测速失败: http://111.48.34.173/000000000000/PLTV/88888888/224/3221230336/1.m3u8
-   错误: HTTPConnectionPool(host='111.48.34.173', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230336/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.173', port=80) at 0x71872aa5bf90>, 'Connection to 111.48.34.173 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.173:80
-[2026-12-16 02:08:19] ❌ 测速失败: http://111.48.34.176/000000000000/PLTV/88888888/224/3221230371/1.m3u8
-   错误: HTTPConnectionPool(host='111.48.34.176', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230371/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.176', port=80) at 0x71872a920b50>, 'Connection to 111.48.34.176 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.176:80
-[2026-12-16 02:08:22] ❌ 测速失败: http://111.48.34.172/000000000000/PLTV/88888888/224/3221229871/1.m3u8
-   错误: HTTPConnectionPool(host='111.48.34.172', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221229871/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.172', port=80) at 0x71872a966750>, 'Connection to 111.48.34.172 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.172:80
-[2026-12-16 02:08:25] ❌ 测速失败: http://111.48.34.149/000000000000/PLTV/88888888/224/3221230490/1.m3u8
-   错误: HTTPConnectionPool(host='111.48.34.149', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230490/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.149', port=80) at 0x71872a966b90>, 'Connection to 111.48.34.149 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.149:80
-[2026-12-16 02:08:28] ❌ 测速失败: http://111.48.34.160/000000000000/PLTV/88888888/224/3221230496/1.m3u8
-   错误: HTTPConnectionPool(host='111.48.34.160', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230496/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.160', port=80) at 0x71872a2ffbd0>, 'Connection to 111.48.34.160 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.160:80
-[2026-12-16 02:08:31] ❌ 测速失败: http://111.48.34.157/000000000000/PLTV/88888888/224/3221230588/1.m3u8
-   错误: HTTPConnectionPool(host='111.48.34.157', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230588/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.157', port=80) at 0x71872a2fd050>, 'Connection to 111.48.34.157 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.157:80
-[2026-12-16 02:08:34] ❌ 测速失败: http://111.48.34.227/000000000000/PLTV/88888888/224/3221230599/1.m3u8
-   错误: HTTPConnectionPool(host='111.48.34.227', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230599/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.227', port=80) at 0x71872a960810>, 'Connection to 111.48.34.227 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.227:80
-[2026-12-16 02:08:37] ❌ 测速失败: http://111.48.34.159/000000000000/PLTV/88888888/224/3221230040/1.m3u8
-   错误: HTTPConnectionPool(host='111.48.34.159', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230040/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.159', port=80) at 0x71872a2fdb90>, 'Connection to 111.48.34.159 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.159:80
-[2026-12-16 02:08:39] ⚠️ 仅读取 0.1KB 数据: https://hlsbkmgsplive.miguvideo.com/wd-hunanhd-2500/01.m3u8?&HlsSubType=&encrypt=
-[2026-12-16 02:08:39] ✅ 测速成功: https://hlsbkmgsplive.miguvideo.com/wd-hunanhd-2500/01.m3u8?&HlsSubType=&encrypt=
-   速度: 142.58KB/s > 50KB/s | 数据量: 0.1KB | 总耗时: 1.28s
-[2026-12-16 02:08:39] ⚠️ 仅读取 0.3KB 数据: http://ali-xwl.cztv.com/live/channel011080Plxw.m3u8
-[2026-12-16 02:08:39] ✅ 测速成功: http://ali-xwl.cztv.com/live/channel011080Plxw.m3u8
-   速度: 345.70KB/s > 50KB/s | 数据量: 0.3KB | 总耗时: 0.55s
-[2026-12-16 02:08:42] ⚠️ 仅读取 0.4KB 数据: https://tylive.kan0512.com/norecord/csztv4k_4k.m3u8
-[2026-12-16 02:08:42] ✅ 测速成功: https://tylive.kan0512.com/norecord/csztv4k_4k.m3u8
-   速度: 377.93KB/s > 50KB/s | 数据量: 0.4KB | 总耗时: 2.61s
-[2026-12-16 02:08:43] ⚠️ 仅读取 0.3KB 数据: https://live-auth.51kandianshi.com/szgd/csztv4k_hd.m3u8
-[2026-12-16 02:08:43] ✅ 测速成功: https://live-auth.51kandianshi.com/szgd/csztv4k_hd.m3u8
-   速度: 297.85KB/s > 50KB/s | 数据量: 0.3KB | 总耗时: 1.04s
-[2026-12-16 02:08:44] ⚠️ 仅读取 0.3KB 数据: https://event.pull.hebtv.com:443/live/live101.m3u8
-[2026-12-16 02:08:44] ✅ 测速成功: https://event.pull.hebtv.com:443/live/live101.m3u8
-   速度: 339.84KB/s > 50KB/s | 数据量: 0.3KB | 总耗时: 1.18s
-[2026-12-16 02:08:46] ⚠️ 仅读取 0.3KB 数据: https://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=550af55c0ea34ce492748481415b6dfa&txTime=1903e7b17de
-[2026-12-16 02:08:46] ✅ 测速成功: https://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=550af55c0ea34ce492748481415b6dfa&txTime=1903e7b17de
-   速度: 300.78KB/s > 50KB/s | 数据量: 0.3KB | 总耗时: 1.80s
-[2026-12-16 02:08:47] ⚠️ 仅读取 0.3KB 数据: http://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=140110ae3d6c936a77f94c4f4d85b0d3&txTime=18d57929bd4
-[2026-12-16 02:08:47] ✅ 测速成功: http://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=140110ae3d6c936a77f94c4f4d85b0d3&txTime=18d57929bd4
-   速度: 300.78KB/s > 50KB/s | 数据量: 0.3KB | 总耗时: 0.95s
-[2026-12-16 02:08:47] ⚠️ 仅读取 0.2KB 数据: http://38.75.136.137:98/gslb/dsdqbv/cctv1hd.m3u8?auth=test20251009
-[2026-12-16 02:08:47] ✅ 测速成功: http://38.75.136.137:98/gslb/dsdqbv/cctv1hd.m3u8?auth=test20251009
-   速度: 208.98KB/s > 50KB/s | 数据量: 0.2KB | 总耗时: 0.19s
-[2026-12-16 02:08:47] ⚠️ 仅读取 0.2KB 数据: http://111.61.236.247:9081/hls/68/index.m3u8
-[2026-12-16 02:08:47] ✅ 测速成功: http://111.61.236.247:9081/hls/68/index.m3u8
-   速度: 233.40KB/s > 50KB/s | 数据量: 0.2KB | 总耗时: 0.52s
-[2026-12-16 02:08:49] ⚠️ 仅读取 0.3KB 数据: http://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8
-[2026-12-16 02:08:49] ✅ 测速成功: http://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8
-   速度: 291.99KB/s > 50KB/s | 数据量: 0.3KB | 总耗时: 1.19s
-[2026-12-16 02:08:49] ⚠️ 仅读取 0.1KB 数据: https://0472.org/hls/cgtn.m3u8
-[2026-12-16 02:08:49] ✅ 测速成功: https://0472.org/hls/cgtn.m3u8
-   速度: 125.98KB/s > 50KB/s | 数据量: 0.1KB | 总耗时: 0.22s
-[2026-12-16 02:08:49] ⚠️ 仅读取 0.2KB 数据: https://global.cgtn.cicc.media.caton.cloud/master/cgtn-america.m3u8
-[2026-12-16 02:08:49] ✅ 测速成功: https://global.cgtn.cicc.media.caton.cloud/master/cgtn-america.m3u8
-   速度: 221.68KB/s > 50KB/s | 数据量: 0.2KB | 总耗时: 0.32s
-[2026-12-16 02:08:50] ⚠️ 仅读取 0.4KB 数据: https://dash2.antik.sk/live/test_cctv_tizen/playlist.m3u8
-[2026-12-16 02:08:50] ✅ 测速成功: https://dash2.antik.sk/live/test_cctv_tizen/playlist.m3u8
-   速度: 416.02KB/s > 50KB/s | 数据量: 0.4KB | 总耗时: 0.51s
-[2026-12-16 02:08:51] ⚠️ 仅读取 0.2KB 数据: http://107.150.60.122/live/cctv4k.m3u8
-[2026-12-16 02:08:51] ✅ 测速成功: http://107.150.60.122/live/cctv4k.m3u8
-   速度: 164.06KB/s > 50KB/s | 数据量: 0.2KB | 总耗时: 0.91s
-[2026-12-16 02:08:51] ⚠️ 仅读取 0.3KB 数据: https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL1.smil/playlist.m3u8
-[2026-12-16 02:08:51] ✅ 测速成功: https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL1.smil/playlist.m3u8
-   速度: 285.16KB/s > 50KB/s | 数据量: 0.3KB | 总耗时: 0.56s
-[2026-12-16 02:08:52] ⚠️ 仅读取 0.2KB 数据: http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
-[2026-12-16 02:08:52] ✅ 测速成功: http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
-   速度: 225.59KB/s > 50KB/s | 数据量: 0.2KB | 总耗时: 0.72s
-[2026-12-16 02:08:53] ⚠️ 仅读取 0.8KB 数据: http://bp-resource-dfl.bestv.cn/148/3/video.m3u8
-[2026-12-16 02:08:53] ✅ 测速成功: http://bp-resource-dfl.bestv.cn/148/3/video.m3u8
-   速度: 832.03KB/s > 50KB/s | 数据量: 0.8KB | 总耗时: 0.94s
-[2026-12-16 02:08:54] ⚠️ 仅读取 0.3KB 数据: https://ali-m-l.cztv.com/channels/lantian/channel10/1080p.m3u8
-[2026-12-16 02:08:54] ✅ 测速成功: https://ali-m-l.cztv.com/channels/lantian/channel10/1080p.m3u8
-   速度: 288.09KB/s > 50KB/s | 数据量: 0.3KB | 总耗时: 0.89s
-[2026-12-16 02:08:56] ⚠️ 仅读取 0.3KB 数据: http://l.cztvcloud.com/channels/lantian/SXqingtian1/720p.m3u8?zzhed
-[2026-12-16 02:08:56] ✅ 测速成功: http://l.cztvcloud.com/channels/lantian/SXqingtian1/720p.m3u8?zzhed
-   速度: 289.06KB/s > 50KB/s | 数据量: 0.3KB | 总耗时: 2.54s
-[2026-12-16 02:08:58] ⚠️ 仅读取 0.3KB 数据: https://hwapi.yntv.net/62hdvf/rjwt14.m3u8
-[2026-12-16 02:08:58] ✅ 测速成功: https://hwapi.yntv.net/62hdvf/rjwt14.m3u8
-   速度: 266.60KB/s > 50KB/s | 数据量: 0.3KB | 总耗时: 1.55s
-[2026-12-16 02:09:00] ⚠️ 仅读取 0.1KB 数据: http://lvbaiducdnct.inter.ptqy.gitv.tv:80/tslive/c54_fast_1052_720P_t10/c54_fast_1052_720P_t10.m3u8?d
-[2026-12-16 02:09:00] ✅ 测速成功: http://lvbaiducdnct.inter.ptqy.gitv.tv:80/tslive/c54_fast_1052_720P_t10/c54_fast_1052_720P_t10.m3u8?d
-   速度: 148.44KB/s > 50KB/s | 数据量: 0.1KB | 总耗时: 1.70s
+[2026-12-16 16:58:05] ⚠️ 仅读取 1.2KB 数据: https://d7x8z4yuq42qn.cloudfront.net/index_7.m3u8
+[2026-12-16 16:58:05] ✅ 测速成功: https://d7x8z4yuq42qn.cloudfront.net/index_7.m3u8
+   速度: 1175.78KB/s > 50KB/s | 数据量: 1.2KB | 总耗时: 0.41s
+[2026-12-16 16:58:07] ⚠️ 仅读取 0.1KB 数据: http://liveko24-manminglobal3.ktcdn.co.kr/liveko24/gcnko_high/playlist.m3u8
+[2026-12-16 16:58:07] ✅ 测速成功: http://liveko24-manminglobal3.ktcdn.co.kr/liveko24/gcnko_high/playlist.m3u8
+   速度: 103.52KB/s > 50KB/s | 数据量: 0.1KB | 总耗时: 1.46s
+[2026-12-16 16:58:08] ⚠️ 仅读取 0.1KB 数据: https://ebsonair.ebs.co.kr/groundwavefamilypc/familypc1m/playlist.m3u8
+[2026-12-16 16:58:08] ✅ 测速成功: https://ebsonair.ebs.co.kr/groundwavefamilypc/familypc1m/playlist.m3u8
+   速度: 123.05KB/s > 50KB/s | 数据量: 0.1KB | 总耗时: 1.63s
+[2026-12-16 16:58:09] ⚠️ 仅读取 0.1KB 数据: http://ebsonairios.ebs.co.kr/ebs2tablet500k/tablet500k/ebs2tablet500k.index.m3u8?zshijd
+[2026-12-16 16:58:09] ✅ 测速成功: http://ebsonairios.ebs.co.kr/ebs2tablet500k/tablet500k/ebs2tablet500k.index.m3u8?zshijd
+   速度: 128.91KB/s > 50KB/s | 数据量: 0.1KB | 总耗时: 1.08s
+[2026-12-16 16:58:12] ⚠️ 仅读取 0.4KB 数据: https://cdntv.tbs.seoul.kr/tbs/tbs_tv_web.smil/playlist.m3u8
+[2026-12-16 16:58:12] ✅ 测速成功: https://cdntv.tbs.seoul.kr/tbs/tbs_tv_web.smil/playlist.m3u8
+   速度: 422.85KB/s > 50KB/s | 数据量: 0.4KB | 总耗时: 2.44s
+[2026-12-16 16:58:13] ⚠️ 仅读取 0.4KB 数据: http://113.25.252.226:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
+[2026-12-16 16:58:13] ✅ 测速成功: http://113.25.252.226:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
+   速度: 422.85KB/s > 50KB/s | 数据量: 0.4KB | 总耗时: 1.46s
+[2026-12-16 16:58:14] ⚠️ 仅读取 0.1KB 数据: https://v3.mediacast.hk/webcast/bshdlive-pc/playlist.m3u8
+[2026-12-16 16:58:14] ✅ 测速成功: https://v3.mediacast.hk/webcast/bshdlive-pc/playlist.m3u8
+   速度: 147.46KB/s > 50KB/s | 数据量: 0.1KB | 总耗时: 1.01s
+[2026-12-16 16:58:14] ⚠️ 仅读取 0.5KB 数据: https://rthktv33-live.akamaized.net/hls/live/2101641/RTHKTV33/stream04/streamPlaylist.m3u8
+[2026-12-16 16:58:14] ✅ 测速成功: https://rthktv33-live.akamaized.net/hls/live/2101641/RTHKTV33/stream04/streamPlaylist.m3u8
+   速度: 450.20KB/s > 50KB/s | 数据量: 0.5KB | 总耗时: 0.16s
+[2026-12-16 16:58:15] ⚠️ 仅读取 0.5KB 数据: https://rthktv34-live.akamaized.net/hls/live/2101642/RTHKTV34/stream04/streamPlaylist.m3u8
+[2026-12-16 16:58:15] ✅ 测速成功: https://rthktv34-live.akamaized.net/hls/live/2101642/RTHKTV34/stream04/streamPlaylist.m3u8
+   速度: 452.15KB/s > 50KB/s | 数据量: 0.5KB | 总耗时: 0.29s
+[2026-12-16 16:58:15] ⚠️ 仅读取 0.5KB 数据: https://rthktv35-live.akamaized.net/hls/live/2101643/RTHKTV35/stream02/streamPlaylist.m3u8
+[2026-12-16 16:58:15] ✅ 测速成功: https://rthktv35-live.akamaized.net/hls/live/2101643/RTHKTV35/stream02/streamPlaylist.m3u8
+   速度: 452.15KB/s > 50KB/s | 数据量: 0.5KB | 总耗时: 0.30s
+[2026-12-16 16:58:18] ❌ 测速失败: http://111.48.34.153/000000000000/PLTV/88888888/224/3221230563/1.m3u8
+   错误: HTTPConnectionPool(host='111.48.34.153', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230563/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.153', port=80) at 0x77e765191e50>, 'Connection to 111.48.34.153 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.153:80
+[2026-12-16 16:58:21] ❌ 测速失败: http://111.48.34.221/000000000000/PLTV/88888888/224/3221230359/1.m3u8
+   错误: HTTPConnectionPool(host='111.48.34.221', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230359/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.221', port=80) at 0x77e7651c1210>, 'Connection to 111.48.34.221 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.221:80
+[2026-12-16 16:58:24] ❌ 测速失败: http://111.48.34.212/000000000000/PLTV/88888888/224/3221230150/1.m3u8
+   错误: HTTPConnectionPool(host='111.48.34.212', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230150/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.212', port=80) at 0x77e7651c2290>, 'Connection to 111.48.34.212 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.212:80
+[2026-12-16 16:58:27] ❌ 测速失败: http://111.48.34.191/000000000000/PLTV/88888888/224/3221230489/1.m3u8
+   错误: HTTPConnectionPool(host='111.48.34.191', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230489/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.191', port=80) at 0x77e7651c2bd0>, 'Connection to 111.48.34.191 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.191:80
+[2026-12-16 16:58:30] ❌ 测速失败: http://111.48.34.152/000000000000/PLTV/88888888/224/3221230530/1.m3u8
+   错误: HTTPConnectionPool(host='111.48.34.152', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230530/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.152', port=80) at 0x77e7651c0c90>, 'Connection to 111.48.34.152 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.152:80
+[2026-12-16 16:58:33] ❌ 测速失败: http://111.48.34.155/000000000000/PLTV/88888888/224/3221230585/1.m3u8
+   错误: HTTPConnectionPool(host='111.48.34.155', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230585/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.155', port=80) at 0x77e7651c2990>, 'Connection to 111.48.34.155 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.155:80
+[2026-12-16 16:58:36] ❌ 测速失败: http://111.48.34.146/000000000000/PLTV/88888888/224/3221230455/1.m3u8
+   错误: HTTPConnectionPool(host='111.48.34.146', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230455/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.146', port=80) at 0x77e76518db50>, 'Connection to 111.48.34.146 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.146:80
+[2026-12-16 16:58:39] ❌ 测速失败: http://111.48.34.181/000000000000/PLTV/88888888/224/3221230451/1.m3u8
+   错误: HTTPConnectionPool(host='111.48.34.181', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230451/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.181', port=80) at 0x77e7685ce8d0>, 'Connection to 111.48.34.181 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.181:80
+[2026-12-16 16:58:42] ❌ 测速失败: http://111.48.34.193/000000000000/PLTV/88888888/224/3221230442/1.m3u8
+   错误: HTTPConnectionPool(host='111.48.34.193', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230442/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.193', port=80) at 0x77e765218650>, 'Connection to 111.48.34.193 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.193:80
+[2026-12-16 16:58:46] ❌ 测速失败: http://111.48.34.226/000000000000/PLTV/88888888/224/3221230445/1.m3u8
+   错误: HTTPConnectionPool(host='111.48.34.226', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230445/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.226', port=80) at 0x77e763ac5ed0>, 'Connection to 111.48.34.226 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.226:80
+[2026-12-16 16:58:49] ❌ 测速失败: http://111.48.34.223/000000000000/PLTV/88888888/224/3221230330/1.m3u8
+   错误: HTTPConnectionPool(host='111.48.34.223', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230330/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.223', port=80) at 0x77e765219ed0>, 'Connection to 111.48.34.223 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.223:80
+[2026-12-16 16:58:52] ❌ 测速失败: http://111.48.34.211/000000000000/PLTV/88888888/224/3221230363/1.m3u8
+   错误: HTTPConnectionPool(host='111.48.34.211', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230363/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.211', port=80) at 0x77e76518d910>, 'Connection to 111.48.34.211 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.211:80
+[2026-12-16 16:58:55] ❌ 测速失败: http://111.48.34.232/000000000000/PLTV/88888888/224/3221230493/1.m3u8
+   错误: HTTPConnectionPool(host='111.48.34.232', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230493/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.232', port=80) at 0x77e7671a3750>, 'Connection to 111.48.34.232 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.232:80
+[2026-12-16 16:58:58] ❌ 测速失败: http://111.48.34.233/000000000000/PLTV/88888888/224/3221230447/1.m3u8
+   错误: HTTPConnectionPool(host='111.48.34.233', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230447/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.233', port=80) at 0x77e7652191d0>, 'Connection to 111.48.34.233 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.233:80
+[2026-12-16 16:59:01] ❌ 测速失败: http://111.48.34.210/000000000000/PLTV/88888888/224/3221230571/1.m3u8
+   错误: HTTPConnectionPool(host='111.48.34.210', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230571/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.210', port=80) at 0x77e765191e50>, 'Connection to 111.48.34.210 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.210:80
+[2026-12-16 16:59:04] ❌ 测速失败: http://111.48.34.169/000000000000/PLTV/88888888/224/3221230541/1.m3u8
+   错误: HTTPConnectionPool(host='111.48.34.169', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230541/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.169', port=80) at 0x77e7685ceb90>, 'Connection to 111.48.34.169 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.169:80
+[2026-12-16 16:59:07] ❌ 测速失败: http://111.48.34.162/000000000000/PLTV/88888888/224/3221230482/1.m3u8
+   错误: HTTPConnectionPool(host='111.48.34.162', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230482/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.162', port=80) at 0x77e7651c1350>, 'Connection to 111.48.34.162 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.162:80
+[2026-12-16 16:59:10] ❌ 测速失败: http://111.48.34.165/000000000000/PLTV/88888888/224/3221230543/1.m3u8
+   错误: HTTPConnectionPool(host='111.48.34.165', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230543/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.165', port=80) at 0x77e765190990>, 'Connection to 111.48.34.165 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.165:80
+[2026-12-16 16:59:13] ❌ 测速失败: http://111.48.34.183/000000000000/PLTV/88888888/224/3221230139/1.m3u8
+   错误: HTTPConnectionPool(host='111.48.34.183', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230139/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.183', port=80) at 0x77e76518d410>, 'Connection to 111.48.34.183 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.183:80
+[2026-12-16 16:59:16] ❌ 测速失败: http://111.48.34.230/000000001000/PLTV/88888888/224/3221230571/1.m3u8
+   错误: HTTPConnectionPool(host='111.48.34.230', port=80): Max retries exceeded with url: /000000001000/PLTV/88888888/224/3221230571/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.230', port=80) at 0x77e7685cf410>, 'Connection to 111.48.34.230 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.230:80
+[2026-12-16 16:59:19] ❌ 测速失败: http://111.48.34.185/000000000000/PLTV/88888888/224/3221230498/1.m3u8
+   错误: HTTPConnectionPool(host='111.48.34.185', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230498/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.185', port=80) at 0x77e7651c2150>, 'Connection to 111.48.34.185 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.185:80
+[2026-12-16 16:59:22] ❌ 测速失败: http://111.48.34.168/000000000000/PLTV/88888888/224/3221230492/1.m3u8
+   错误: HTTPConnectionPool(host='111.48.34.168', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230492/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.168', port=80) at 0x77e76518d050>, 'Connection to 111.48.34.168 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.168:80
+[2026-12-16 16:59:25] ❌ 测速失败: http://111.48.34.219/000000000000/PLTV/88888888/224/3221229739/1.m3u8
+   错误: HTTPConnectionPool(host='111.48.34.219', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221229739/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.219', port=80) at 0x77e76518fe10>, 'Connection to 111.48.34.219 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.219:80
+[2026-12-16 16:59:28] ❌ 测速失败: http://111.48.34.187/000000000000/PLTV/88888888/224/3221230448/1.m3u8
+   错误: HTTPConnectionPool(host='111.48.34.187', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230448/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.187', port=80) at 0x77e76518df50>, 'Connection to 111.48.34.187 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.187:80
+[2026-12-16 16:59:31] ❌ 测速失败: http://111.48.34.190/000000000000/PLTV/88888888/224/3221230501/1.m3u8
+   错误: HTTPConnectionPool(host='111.48.34.190', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230501/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.190', port=80) at 0x77e76518fa10>, 'Connection to 111.48.34.190 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.190:80
+[2026-12-16 16:59:34] ❌ 测速失败: http://111.48.34.178/000000000000/PLTV/88888888/224/3221230503/1.m3u8
+   错误: HTTPConnectionPool(host='111.48.34.178', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230503/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.178', port=80) at 0x77e7651913d0>, 'Connection to 111.48.34.178 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.178:80
+[2026-12-16 16:59:37] ❌ 测速失败: http://111.48.34.164/000000000000/PLTV/88888888/224/3221229752/1.m3u8
+   错误: HTTPConnectionPool(host='111.48.34.164', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221229752/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.164', port=80) at 0x77e765191950>, 'Connection to 111.48.34.164 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.164:80
+[2026-12-16 16:59:41] ❌ 测速失败: http://111.48.34.186/000000000000/PLTV/88888888/224/3221230507/1.m3u8
+   错误: HTTPConnectionPool(host='111.48.34.186', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230507/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.186', port=80) at 0x77e765182d50>, 'Connection to 111.48.34.186 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.186:80
+[2026-12-16 16:59:44] ❌ 测速失败: http://111.48.34.147/000000000000/PLTV/88888888/224/3221230511/1.m3u8
+   错误: HTTPConnectionPool(host='111.48.34.147', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230511/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.147', port=80) at 0x77e765182650>, 'Connection to 111.48.34.147 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.147:80
+[2026-12-16 16:59:47] ❌ 测速失败: http://111.48.34.220/000000000000/PLTV/88888888/224/3221230637/1.m3u8
+   错误: HTTPConnectionPool(host='111.48.34.220', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230637/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.220', port=80) at 0x77e76518e510>, 'Connection to 111.48.34.220 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.220:80
+[2026-12-16 16:59:50] ❌ 测速失败: http://111.48.246.74/000000001000/PLTV/88888888/224/3221230441/1.m3u8
+   错误: HTTPConnectionPool(host='111.48.246.74', port=80): Max retries exceeded with url: /000000001000/PLTV/88888888/224/3221230441/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.246.74', port=80) at 0x77e76518c990>, 'Connection to 111.48.246.74 timed out. (connect timeout=3.05)')) | 域名: 111.48.246.74:80
+[2026-12-16 16:59:53] ❌ 测速失败: http://111.48.34.177/000000000000/PLTV/88888888/224/3221230519/1.m3u8
+   错误: HTTPConnectionPool(host='111.48.34.177', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230519/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.177', port=80) at 0x77e765219550>, 'Connection to 111.48.34.177 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.177:80
+[2026-12-16 16:59:56] ❌ 测速失败: http://111.48.34.189/000000000000/PLTV/88888888/224/3221230140/1.m3u8
+   错误: HTTPConnectionPool(host='111.48.34.189', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230140/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.189', port=80) at 0x77e763ac71d0>, 'Connection to 111.48.34.189 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.189:80
+[2026-12-16 16:59:59] ❌ 测速失败: http://111.48.34.158/000000000000/PLTV/88888888/224/3221230138/1.m3u8
+   错误: HTTPConnectionPool(host='111.48.34.158', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230138/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.158', port=80) at 0x77e7651c2890>, 'Connection to 111.48.34.158 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.158:80
+[2026-12-16 17:00:02] ❌ 测速失败: http://111.48.34.225/000000000000/PLTV/88888888/224/3221230464/1.m3u8
+   错误: HTTPConnectionPool(host='111.48.34.225', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230464/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.225', port=80) at 0x77e76518eb50>, 'Connection to 111.48.34.225 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.225:80
+[2026-12-16 17:00:05] ❌ 测速失败: http://111.48.34.179/000000000000/PLTV/88888888/224/3221230462/1.m3u8
+   错误: HTTPConnectionPool(host='111.48.34.179', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230462/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.179', port=80) at 0x77e7651c3810>, 'Connection to 111.48.34.179 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.179:80
+[2026-12-16 17:00:08] ❌ 测速失败: http://111.48.34.180/000000000000/PLTV/88888888/224/3221230361/1.m3u8
+   错误: HTTPConnectionPool(host='111.48.34.180', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230361/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.180', port=80) at 0x77e7651c1150>, 'Connection to 111.48.34.180 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.180:80
+[2026-12-16 17:00:11] ❌ 测速失败: http://111.48.34.215/000000000000/PLTV/88888888/224/3221230709/1.m3u8
+   错误: HTTPConnectionPool(host='111.48.34.215', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230709/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.215', port=80) at 0x77e765219f90>, 'Connection to 111.48.34.215 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.215:80
+[2026-12-16 17:00:14] ❌ 测速失败: http://111.48.34.196/000000000000/PLTV/88888888/224/3221230036/1.m3u8
+   错误: HTTPConnectionPool(host='111.48.34.196', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230036/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.196', port=80) at 0x77e765182950>, 'Connection to 111.48.34.196 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.196:80
+[2026-12-16 17:00:17] ❌ 测速失败: http://111.48.34.175/000000000000/PLTV/88888888/224/3221230713/1.m3u8
+   错误: HTTPConnectionPool(host='111.48.34.175', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230713/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.175', port=80) at 0x77e7651802d0>, 'Connection to 111.48.34.175 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.175:80
+[2026-12-16 17:00:20] ❌ 测速失败: http://111.48.34.222/000000000000/PLTV/88888888/224/3221230711/1.m3u8
+   错误: HTTPConnectionPool(host='111.48.34.222', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230711/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.222', port=80) at 0x77e76518c3d0>, 'Connection to 111.48.34.222 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.222:80
+[2026-12-16 17:00:23] ❌ 测速失败: http://111.48.34.203/000000000000/PLTV/88888888/224/3221230659/1.m3u8
+   错误: HTTPConnectionPool(host='111.48.34.203', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230659/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.203', port=80) at 0x77e76518c8d0>, 'Connection to 111.48.34.203 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.203:80
+[2026-12-16 17:00:26] ❌ 测速失败: http://111.48.34.229/000000000000/PLTV/88888888/224/3221230410/1.m3u8
+   错误: HTTPConnectionPool(host='111.48.34.229', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230410/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.229', port=80) at 0x77e7685cea50>, 'Connection to 111.48.34.229 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.229:80
+[2026-12-16 17:00:29] ❌ 测速失败: http://111.48.34.154/000000000000/PLTV/88888888/224/3221230555/1.m3u8
+   错误: HTTPConnectionPool(host='111.48.34.154', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230555/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.154', port=80) at 0x77e763ec56d0>, 'Connection to 111.48.34.154 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.154:80
+[2026-12-16 17:00:32] ❌ 测速失败: http://111.48.34.216/000000000000/PLTV/88888888/224/3221230459/1.m3u8
+   错误: HTTPConnectionPool(host='111.48.34.216', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230459/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.216', port=80) at 0x77e765190c10>, 'Connection to 111.48.34.216 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.216:80
+[2026-12-16 17:00:35] ❌ 测速失败: http://111.48.34.170/000000000000/PLTV/88888888/224/3221230523/1.m3u8
+   错误: HTTPConnectionPool(host='111.48.34.170', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230523/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.170', port=80) at 0x77e76518eb50>, 'Connection to 111.48.34.170 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.170:80
+[2026-12-16 17:00:39] ❌ 测速失败: http://111.48.34.163/000000000000/PLTV/88888888/224/3221230626/1.m3u8
+   错误: HTTPConnectionPool(host='111.48.34.163', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230626/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.163', port=80) at 0x77e76518c190>, 'Connection to 111.48.34.163 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.163:80
+[2026-12-16 17:00:42] ❌ 测速失败: http://111.48.34.234/000000000000/PLTV/88888888/224/3221230434/1.m3u8
+   错误: HTTPConnectionPool(host='111.48.34.234', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230434/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.234', port=80) at 0x77e7651c1a10>, 'Connection to 111.48.34.234 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.234:80
+[2026-12-16 17:00:45] ❌ 测速失败: http://111.48.34.188/000000000000/PLTV/88888888/224/3221230483/1.m3u8
+   错误: HTTPConnectionPool(host='111.48.34.188', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230483/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.188', port=80) at 0x77e765218e90>, 'Connection to 111.48.34.188 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.188:80
+[2026-12-16 17:00:48] ❌ 测速失败: http://111.48.34.150/000000000000/PLTV/88888888/224/3221230647/1.m3u8
+   错误: HTTPConnectionPool(host='111.48.34.150', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230647/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.150', port=80) at 0x77e765183910>, 'Connection to 111.48.34.150 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.150:80
+[2026-12-16 17:00:51] ❌ 测速失败: http://111.48.34.208/000000000000/PLTV/88888888/224/3221230584/1.m3u8
+   错误: HTTPConnectionPool(host='111.48.34.208', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230584/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.208', port=80) at 0x77e765181f10>, 'Connection to 111.48.34.208 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.208:80
+[2026-12-16 17:00:54] ❌ 测速失败: http://111.48.34.173/000000000000/PLTV/88888888/224/3221230336/1.m3u8
+   错误: HTTPConnectionPool(host='111.48.34.173', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230336/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.173', port=80) at 0x77e765183210>, 'Connection to 111.48.34.173 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.173:80
+[2026-12-16 17:00:57] ❌ 测速失败: http://111.48.34.176/000000000000/PLTV/88888888/224/3221230371/1.m3u8
+   错误: HTTPConnectionPool(host='111.48.34.176', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230371/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.176', port=80) at 0x77e765180a50>, 'Connection to 111.48.34.176 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.176:80
+[2026-12-16 17:01:00] ❌ 测速失败: http://111.48.34.172/000000000000/PLTV/88888888/224/3221229871/1.m3u8
+   错误: HTTPConnectionPool(host='111.48.34.172', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221229871/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.172', port=80) at 0x77e7685ce810>, 'Connection to 111.48.34.172 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.172:80
+[2026-12-16 17:01:03] ❌ 测速失败: http://111.48.34.149/000000000000/PLTV/88888888/224/3221230490/1.m3u8
+   错误: HTTPConnectionPool(host='111.48.34.149', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230490/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.149', port=80) at 0x77e7651c3c10>, 'Connection to 111.48.34.149 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.149:80
+[2026-12-16 17:01:06] ❌ 测速失败: http://111.48.34.160/000000000000/PLTV/88888888/224/3221230496/1.m3u8
+   错误: HTTPConnectionPool(host='111.48.34.160', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230496/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.160', port=80) at 0x77e76518d810>, 'Connection to 111.48.34.160 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.160:80
+[2026-12-16 17:01:09] ❌ 测速失败: http://111.48.34.157/000000000000/PLTV/88888888/224/3221230588/1.m3u8
+   错误: HTTPConnectionPool(host='111.48.34.157', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230588/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.157', port=80) at 0x77e765190cd0>, 'Connection to 111.48.34.157 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.157:80
+[2026-12-16 17:01:12] ❌ 测速失败: http://111.48.34.227/000000000000/PLTV/88888888/224/3221230599/1.m3u8
+   错误: HTTPConnectionPool(host='111.48.34.227', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230599/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.227', port=80) at 0x77e7671a0550>, 'Connection to 111.48.34.227 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.227:80
+[2026-12-16 17:01:15] ❌ 测速失败: http://111.48.34.159/000000000000/PLTV/88888888/224/3221230040/1.m3u8
+   错误: HTTPConnectionPool(host='111.48.34.159', port=80): Max retries exceeded with url: /000000000000/PLTV/88888888/224/3221230040/1.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='111.48.34.159', port=80) at 0x77e765191c90>, 'Connection to 111.48.34.159 timed out. (connect timeout=3.05)')) | 域名: 111.48.34.159:80
+[2026-12-16 17:01:17] ⚠️ 仅读取 0.4KB 数据: https://tylive.kan0512.com/norecord/csztv4k_4k.m3u8
+[2026-12-16 17:01:17] ✅ 测速成功: https://tylive.kan0512.com/norecord/csztv4k_4k.m3u8
+   速度: 377.93KB/s > 50KB/s | 数据量: 0.4KB | 总耗时: 1.34s
+[2026-12-16 17:01:18] ⚠️ 仅读取 0.3KB 数据: https://live-auth.51kandianshi.com/szgd/csztv4k_hd.m3u8
+[2026-12-16 17:01:18] ✅ 测速成功: https://live-auth.51kandianshi.com/szgd/csztv4k_hd.m3u8
+   速度: 297.85KB/s > 50KB/s | 数据量: 0.3KB | 总耗时: 1.05s
+[2026-12-16 17:01:19] ⚠️ 仅读取 0.3KB 数据: https://event.pull.hebtv.com:443/live/live101.m3u8
+[2026-12-16 17:01:19] ✅ 测速成功: https://event.pull.hebtv.com:443/live/live101.m3u8
+   速度: 339.84KB/s > 50KB/s | 数据量: 0.3KB | 总耗时: 1.57s
+[2026-12-16 17:01:21] ⚠️ 仅读取 0.3KB 数据: https://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=550af55c0ea34ce492748481415b6dfa&txTime=1903e7b17de
+[2026-12-16 17:01:21] ✅ 测速成功: https://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=550af55c0ea34ce492748481415b6dfa&txTime=1903e7b17de
+   速度: 300.78KB/s > 50KB/s | 数据量: 0.3KB | 总耗时: 1.46s
+[2026-12-16 17:01:21] ⚠️ 仅读取 0.3KB 数据: http://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=140110ae3d6c936a77f94c4f4d85b0d3&txTime=18d57929bd4
+[2026-12-16 17:01:21] ✅ 测速成功: http://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=140110ae3d6c936a77f94c4f4d85b0d3&txTime=18d57929bd4
+   速度: 300.78KB/s > 50KB/s | 数据量: 0.3KB | 总耗时: 0.86s
+[2026-12-16 17:01:22] ⚠️ 仅读取 0.2KB 数据: http://38.75.136.137:98/gslb/dsdqbv/cctv1hd.m3u8?auth=test20251009
+[2026-12-16 17:01:22] ✅ 测速成功: http://38.75.136.137:98/gslb/dsdqbv/cctv1hd.m3u8?auth=test20251009
+   速度: 208.98KB/s > 50KB/s | 数据量: 0.2KB | 总耗时: 0.12s
+[2026-12-16 17:01:22] ⚠️ 仅读取 0.2KB 数据: http://111.61.236.247:9081/hls/68/index.m3u8
+[2026-12-16 17:01:22] ✅ 测速成功: http://111.61.236.247:9081/hls/68/index.m3u8
+   速度: 233.40KB/s > 50KB/s | 数据量: 0.2KB | 总耗时: 0.42s
+[2026-12-16 17:01:23] ⚠️ 仅读取 0.3KB 数据: http://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8
+[2026-12-16 17:01:23] ✅ 测速成功: http://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8
+   速度: 291.99KB/s > 50KB/s | 数据量: 0.3KB | 总耗时: 1.05s
+[2026-12-16 17:01:23] ⚠️ 仅读取 0.1KB 数据: https://0472.org/hls/cgtn.m3u8
+[2026-12-16 17:01:23] ✅ 测速成功: https://0472.org/hls/cgtn.m3u8
+   速度: 125.98KB/s > 50KB/s | 数据量: 0.1KB | 总耗时: 0.26s
+[2026-12-16 17:01:24] ⚠️ 仅读取 0.2KB 数据: https://global.cgtn.cicc.media.caton.cloud/master/cgtn-america.m3u8
+[2026-12-16 17:01:24] ✅ 测速成功: https://global.cgtn.cicc.media.caton.cloud/master/cgtn-america.m3u8
+   速度: 221.68KB/s > 50KB/s | 数据量: 0.2KB | 总耗时: 0.43s
+[2026-12-16 17:01:24] ⚠️ 仅读取 0.4KB 数据: https://dash2.antik.sk/live/test_cctv_tizen/playlist.m3u8
+[2026-12-16 17:01:24] ✅ 测速成功: https://dash2.antik.sk/live/test_cctv_tizen/playlist.m3u8
+   速度: 416.02KB/s > 50KB/s | 数据量: 0.4KB | 总耗时: 0.74s
+[2026-12-16 17:01:25] ⚠️ 仅读取 0.2KB 数据: http://107.150.60.122/live/cctv4k.m3u8
+[2026-12-16 17:01:25] ✅ 测速成功: http://107.150.60.122/live/cctv4k.m3u8
+   速度: 206.05KB/s > 50KB/s | 数据量: 0.2KB | 总耗时: 0.07s
+[2026-12-16 17:01:25] ⚠️ 仅读取 0.3KB 数据: https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL1.smil/playlist.m3u8
+[2026-12-16 17:01:25] ✅ 测速成功: https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL1.smil/playlist.m3u8
+   速度: 288.09KB/s > 50KB/s | 数据量: 0.3KB | 总耗时: 0.67s
+[2026-12-16 17:01:26] ⚠️ 仅读取 0.8KB 数据: http://bp-resource-dfl.bestv.cn/148/3/video.m3u8
+[2026-12-16 17:01:26] ✅ 测速成功: http://bp-resource-dfl.bestv.cn/148/3/video.m3u8
+   速度: 832.03KB/s > 50KB/s | 数据量: 0.8KB | 总耗时: 0.59s
+[2026-12-16 17:01:27] ⚠️ 仅读取 0.3KB 数据: https://ali-m-l.cztv.com/channels/lantian/channel10/1080p.m3u8
+[2026-12-16 17:01:27] ✅ 测速成功: https://ali-m-l.cztv.com/channels/lantian/channel10/1080p.m3u8
+   速度: 288.09KB/s > 50KB/s | 数据量: 0.3KB | 总耗时: 0.81s
+[2026-12-16 17:01:30] ⚠️ 仅读取 0.3KB 数据: https://hwapi.yntv.net/62hdvf/rjwt14.m3u8
+[2026-12-16 17:01:30] ✅ 测速成功: https://hwapi.yntv.net/62hdvf/rjwt14.m3u8
+   速度: 266.60KB/s > 50KB/s | 数据量: 0.3KB | 总耗时: 3.02s
+[2026-12-16 17:01:31] ⚠️ 仅读取 0.1KB 数据: http://lvbaiducdnct.inter.ptqy.gitv.tv:80/tslive/c54_fast_1052_720P_t10/c54_fast_1052_720P_t10.m3u8?d
+[2026-12-16 17:01:31] ✅ 测速成功: http://lvbaiducdnct.inter.ptqy.gitv.tv:80/tslive/c54_fast_1052_720P_t10/c54_fast_1052_720P_t10.m3u8?d
+   速度: 148.44KB/s > 50KB/s | 数据量: 0.1KB | 总耗时: 1.38s
